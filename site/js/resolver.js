@@ -196,10 +196,19 @@ export function resolve(prov, yearStart, yearEnd) {
   if (unclear) status = 'unclear';
   if (mixed) status = 'mixed';
   const calendar = yearStart.slice(5) === '01-01' && yearEnd.slice(5) === '12-31' && yearStart.slice(0, 4) === yearEnd.slice(0, 4);
+  // Only the changes that decide the answer can make a caveat worth raising: the change that produced the governing
+  // wording, the first later change that does not reach the year, and any change left open.
+  const decisive = new Set(open);
+  if (status === 'resolved') {
+    decisive.add(idx);
+    if (blocked !== null) decisive.add(blocked);
+  } else if (status === 'not_yet' || status === 'older') decisive.add(0);
+  else steps.forEach((s) => decisive.add(s.change));
   for (const s of steps) {
-    if (s.change > 0 && (C[s.change] || {}).targets_unresolved) {
+    if (s.change > 0 && (C[s.change] || {}).targets_unresolved && decisive.has(s.change)) {
       caveats.push(`for the change in force ${s.in_force}, the amending instructions did not name this provision precisely, so every rule of that amending section is shown`);
     }
+    if (!decisive.has(s.change)) continue;
     const exc = (s.items || []).find((it) => it.exceptions && (it.verdict === 'yes' || it.verdict === 'no'));
     if (exc) {
       caveats.push(`the rule for the change in force ${s.in_force} (${exc.amendment.citation}${exc.rule?.label || ''}) has an exception or proviso ("except that", "However"); the verdict follows its main rule, so read the exception before relying on it`);

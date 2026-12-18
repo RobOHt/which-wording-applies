@@ -237,7 +237,7 @@ async function init() {
   try {
     [meta, index] = await Promise.all([json(`${DATA}meta.json`), json(`${DATA}index.json`)]);
     const c = meta.consolidations;
-    $('currency').textContent = `Income Tax Act consolidations from ${fmt(c[0].commit_date)} to the update of ${fmt(c[c.length - 1].commit_date)} (current to ${meta.current_to}), ${c.length} versions, with ${meta.changes_linked} of ${meta.changes} changes linked to their amending Act. Not an official version.`;
+    $('currency').textContent = `Income Tax Act consolidations from ${fmt(c[0].commit_date)} to the update of ${fmt(c[c.length - 1].commit_date)} (current to ${meta.current_to}), ${c.length} versions, with ${meta.changes_linked.toLocaleString('en-CA')} of ${meta.changes.toLocaleString('en-CA')} changes linked to their amending Act. Not an official version.`;
   } catch (e) {
     $('currency').textContent = 'Could not load the dataset: ' + e.message;
   }
