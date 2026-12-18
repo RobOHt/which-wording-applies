@@ -1,6 +1,17 @@
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const NAMES = { acquill: 'Acquill connector alone', 'acquill+resolver': 'Acquill connector plus the resolver' };
-const BADGE = { right: ['yes', 'right wording'], wrong: ['no', 'wrong wording'], hedged: ['other', 'did not commit'], none: ['other', 'no wording'], ungraded: ['other', 'ungraded'] };
+const BADGE = { right: ['yes', 'right wording'], wrong: ['bad', 'wrong wording'], hedged: ['other', 'did not commit'], none: ['other', 'no wording'], ungraded: ['other', 'ungraded'] };
+
+// Claude's answers are markdown; render the few constructs they use, after escaping everything.
+function md(text) {
+  return esc(text).split('\n').map((line) => {
+    let l = line.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/(^|[^*])\*([^*\n]+)\*/g, '$1<em>$2</em>');
+    if (/^&gt;\s?/.test(l)) return `<span class="q">${l.replace(/^&gt;\s?/, '')}</span>`;
+    if (/^#{1,4}\s/.test(l)) return `<strong>${l.replace(/^#{1,4}\s/, '')}</strong>`;
+    if (/^\s*[-*]\s/.test(l)) return l.replace(/^(\s*)[-*]\s/, '$1• ');
+    return l;
+  }).join('\n');
+}
 
 function pct(a, b) { return b ? `${Math.round((100 * a) / b)}%` : '–'; }
 
@@ -35,7 +46,7 @@ async function main() {
         <div><span class="badge ${cls}">${esc(label)}</span>${row.rule_cited ? '<span class="badge yes">rule cited</span>' : ''}${row.says_unverified ? '<span class="badge other">unverified</span>' : ''}</div>
         <p class="fine">${esc(row.note || '')}</p>
         <div class="calls">Tools called: ${esc((row.calls || []).join(', ') || 'none')}</div>
-        <details><summary>Claude's answer</summary><pre>${esc(row.answer || '')}</pre></details></div>`;
+        <details><summary>Claude's answer</summary><pre>${md(row.answer || '')}</pre></details></div>`;
     }
     out += `</div><details style="padding:0 16px 12px"><summary class="fine">Question asked</summary><p>${esc(c.question)}</p></details></article>`;
   }

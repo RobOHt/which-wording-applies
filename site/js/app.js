@@ -27,22 +27,31 @@ async function loadSection(sec) {
 // ---------------------------------------------------------------- autocomplete
 let active = -1;
 function suggestions(q) {
-  const n = normalizeLabel(q).toLowerCase();
-  if (!n) return [];
-  const starts = [], words = [];
+  const raw = q.trim().toLowerCase().replace(/[“”]/g, '"');
+  if (!raw) return [];
+  // "89(1) "low", 89(1) low rate, 248(1) substantive: a label followed by words of a defined term (quote optional)
+  const split = raw.match(/^((?:s\.|ss\.|section|subsection|paragraph|ita)?\s*\d[^\s"]*)\s*"?\s*([a-z].*?)"?$/);
+  const lab = split ? normalizeLabel(split[1]).toLowerCase() : normalizeLabel(raw).toLowerCase();
+  const words = split ? split[2].trim() : '';
+  const termOnly = !split && !/\d/.test(raw) && raw.length > 2;
+  const starts = [], other = [];
   for (const row of index) {
-    const lab = row[0].toLowerCase();
-    if (lab.startsWith(n)) starts.push(row);
-    else if (n.length > 3 && (row[2] || '').toLowerCase().includes(q.toLowerCase())) words.push(row);
-    if (starts.length > 40) break;
+    const L = row[0].toLowerCase();
+    if (words) {
+      if (L.startsWith(lab) && L.includes(words)) starts.push(row);
+    } else if (termOnly) {
+      if (L.includes(`"${raw}`)) starts.push(row);
+      else if ((row[2] || '').toLowerCase().includes(raw)) other.push(row);
+    } else if (L.startsWith(lab)) starts.push(row);
+    if (starts.length > 60) break;
   }
   starts.sort((a, b) => a[0].length - b[0].length);
-  return [...starts, ...words].slice(0, 12);
+  return [...starts, ...other].slice(0, 12);
 }
 function showSuggest() {
   const rows = suggestions(provIn.value);
   active = -1;
-  if (!rows.length) { sug.hidden = true; return; }
+  if (!rows.length) { sug.hidden = true; sug.innerHTML = ''; return; }
   sug.innerHTML = rows.map((r, i) => `<li role="option" data-i="${i}" data-lab="${esc(r[0])}"><span class="lab">${esc(r[0])}</span><span class="note">${esc(r[2] || '')}${r[3] > 1 ? ` · ${r[3]} wordings since 2021` : ''}</span></li>`).join('');
   sug.hidden = false;
 }
@@ -173,7 +182,8 @@ function render(label, data, prov, res, ys, ye) {
     const canDiff = res.naive_differs && res.naive.year_end >= 0 && res.status === 'resolved';
     html += `<div class="tabs">${tabs}${canDiff ? `<button type="button" data-diff="1" aria-pressed="false">Compare with the year-end wording</button>` : ''}</div>`;
     html += `<pre class="text" id="wording">${esc(W[pick].text)}</pre>`;
-    html += `<p class="src">From the consolidation of ${fmt(W[pick].first_seen)} (current to ${esc(W[pick].first_current_to || '')}) · <a href="${esc(W[pick].xml)}">consolidated Act XML at that version</a></p>`;
+    html += `<p class="src" id="legend" hidden>Struck through: words only in the wording in force on the year-end. Highlighted: words only in the wording that governs this year.</p>`;
+    html += `<p class="src">From the consolidation of ${fmt(W[pick].first_seen)}${W[pick].first_current_to ? ` (current to ${esc(W[pick].first_current_to)})` : ''} · <a href="${esc(W[pick].xml)}">consolidated Act XML at that version</a></p>`;
   }
   html += `</div>`;
   // timeline
@@ -189,10 +199,15 @@ function render(label, data, prov, res, ys, ye) {
   out.querySelectorAll('.tabs button').forEach((b) => b.addEventListener('click', () => {
     out.querySelectorAll('.tabs button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
     const pre = $('wording');
+    const legend = $('legend');
     if (b.dataset.diff) {
       const d = diff(W[res.naive.year_end].text, W[res.applies].text);
       pre.innerHTML = d ?? esc(W[res.applies].text);
-    } else pre.textContent = W[Number(b.dataset.k)].text;
+      if (legend) legend.hidden = !d;
+    } else {
+      pre.textContent = W[Number(b.dataset.k)].text;
+      if (legend) legend.hidden = true;
+    }
   }));
 }
 

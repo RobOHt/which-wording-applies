@@ -109,6 +109,13 @@ def instruction_targets(text: str, amended_text: str = "") -> list[str]:
     return labs
 
 
+def other_act_subject(text: str) -> bool:
+    """A rule whose subject is a provision of another Act or of the Regulations ("... of Schedule II to the Income Tax
+    Regulations, as enacted by ...") never governs an Income Tax Act provision."""
+    subject = re.split(r" (?:is|are) deemed| appl(?:y|ies)| comes? into force", text)[0]
+    return bool(re.search(r"\b(?:of|to) the (?!Income Tax Act\b)[A-Z][A-Za-z,’' ]*(?:Act|Regulations|Code)\b", subject))
+
+
 def unresolved_filter(rec: dict) -> bool:
     """True when the record singles out relevant amending subsections (so the others can be dropped)."""
     return any(a.get("relevant") for a in rec.get("amending", []))
@@ -288,12 +295,22 @@ def amendment_record(st: dict, num: str, prov: str) -> dict:
         rec["targets_unresolved"] = True
     for r in rule_subs:
         cov = covered_subsections(r["text"])
+        # a rule that names a provision of the amended Act ("Paragraph 12(1)(t) of the Income Tax Act, as enacted by
+        # subsection (2), is deemed ...") only counts for that provision, its parts and its parents
+        named = instruction_targets(r["text"].split(" is deemed")[0].split(" applies")[0].split(" apply")[0].split(" come")[0])
+        if (named and not any(related(t, prov) for t in named)) or other_act_subject(r["text"]):
+            continue
         if cov is None or any(c in rel_nums for c in cov):
             rec["rules"].append({"label": r["label"], "text": r["text"], "covers": cov, "parsed": parse_rule(r["text"], info.get("assent"))})
     if rec["rules"]:
         rec["rule_source"] = "application provision in the amending section"
     else:
-        extra = standalone_rules(st, num)
+        extra = []
+        for e in standalone_rules(st, num):
+            named = instruction_targets(e["text"].split(" is deemed")[0].split(" applies")[0].split(" apply")[0].split(" come")[0])
+            if (named and not any(related(t, prov) for t in named)) or other_act_subject(e["text"]):
+                continue
+            extra.append(e)
         for e in extra:
             rec["rules"].append({"label": e["where"], "text": e["text"], "covers": None, "parsed": parse_rule(e["text"], info.get("assent"))})
         if extra:

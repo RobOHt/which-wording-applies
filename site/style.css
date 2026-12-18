@@ -69,6 +69,7 @@ a { color: var(--accent); }
 .badge.yes { background: var(--ok); color: #fff; }
 .badge.no { background: #7b8794; color: #fff; }
 .badge.other { background: var(--warn); color: #fff; }
+.badge.bad { background: var(--bad); color: #fff; }
 .text { white-space: pre-wrap; font-family: var(--serif); font-size: 1.02rem; line-height: 1.6; background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; margin: 0; max-height: 460px; overflow: auto; }
 .text del { background: #fbe0dd; color: #7d2019; text-decoration: line-through; }
 .text ins { background: #d9f0e2; color: #14532d; text-decoration: none; }

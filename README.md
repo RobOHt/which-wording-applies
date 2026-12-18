@@ -13,7 +13,7 @@ Justice Canada's consolidated Income Tax Act carries a reader note that says "Ap
 - S.C. 2024, c. 15, s. 31 added "or a substantive CCPC at any time in the year" to section 123.3 on June 20, 2024, and its subsection (2) reads "Subsection (1) applies to taxation years that end on or after April 7, 2022." A calendar 2022 year therefore takes a wording that no consolidation showed until mid 2024. The CRA's T2 guide (chapter 7, line 604) describes the same rule as applying "for tax years starting after April 6, 2022", which gives a different answer for any year that began before April 7, 2022 and ended after it.
 - S.C. 2022, c. 19, s. 21 changed the taxable capital grind in 125(5.1)(a) from A × B/$11,250 to A × B ÷ $90,000 on December 15, 2022, but subsection (2) applies it only to "taxation years that begin on or after April 7, 2022". A calendar 2022 year keeps the $11,250 wording even though the wording in force on December 31, 2022 is the $90,000 one, and a short year from May 1 to November 30, 2022 takes the $90,000 wording although it ended before that wording was consolidated.
 
-This is the normal case rather than an edge case. Of the 475 amending-Act sections behind changes to the Act consolidated since February 2021, 333 carry an application or coming-into-force rule that reaches back before the date the consolidation shows the change in force.
+This is the normal case rather than an edge case. Of the 475 amending-Act sections behind changes to the Act consolidated since February 2021, 339 carry an application or coming-into-force rule that reaches back before the date the consolidation shows the change in force.
 
 ## What it does
 
@@ -27,6 +27,8 @@ Give it a provision and the first and last day of a taxation year. It returns th
 | `split` | The provision changed during the year, so one wording applies before the in-force date and the other after it. |
 | `depends` | The amendment applies by the date of a transaction or event, not by taxation year. |
 | `mixed`, `unclear` | A rule needs a person to read it; every rule is quoted. |
+
+Across the 2,217 provisions changed since February 2021 and the calendar years 2021 to 2025, the resolver decides 79% of the 11,085 provision-years outright, answers another 10% with the date on which the wording changed mid-year or with the transaction date that decides it, and hands the remaining 10% to a person with every rule quoted.
 
 It comes in three forms that share one resolver, `site/js/resolver.js`.
 
