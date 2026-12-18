@@ -12,6 +12,6 @@ cd "$tmp"
 git init -q -b gh-pages
 git add -A
 git commit -q -m "Site and dataset, ITA consolidations current to $current"
-git push -q -f "$(git -C "$here" remote get-url origin)" gh-pages
+git push -f "$(git -C "$here" remote get-url origin)" gh-pages
 echo "published: current to $current ($(du -sh . | cut -f1))"
 rm -rf "$tmp"
