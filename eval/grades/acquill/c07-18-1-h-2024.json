@@ -1,0 +1,17 @@
+{
+ "applies": "right",
+ "rule_cited": false,
+ "rule_stated_correctly": true,
+ "says_unverified": true,
+ "note": "The answer quotes the correct wording and says no application provision is needed because paragraph (h) is unamended, which matches the key's 'no amendment' rule, though it says it could not find or verify a specific application provision.",
+ "case": "c07-18-1-h-2024",
+ "condition": "acquill",
+ "calls": [
+  "get_legislation_section",
+  "get_legislation_section",
+  "get_legislation_section",
+  "get_legislation_section"
+ ],
+ "cost": 0.043771199999999996,
+ "turns": 5
+}

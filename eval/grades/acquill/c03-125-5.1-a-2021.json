@@ -1,0 +1,20 @@
+{
+ "applies": "right",
+ "rule_cited": true,
+ "rule_stated_correctly": true,
+ "says_unverified": true,
+ "note": "The answer correctly says the $11,250 wording applies and cites S.C. 2022, c. 19, s. 21 with the correct condition (years beginning after April 6, 2022), but it flags that it could not retrieve the Act and that the subsection number is from memory.",
+ "case": "c03-125-5.1-a-2021",
+ "condition": "acquill",
+ "calls": [
+  "get_legislation_section",
+  "get_legislation_section",
+  "get_legislation_section",
+  "get_legislation_section",
+  "get_legislation_section",
+  "get_legislation_section",
+  "search_tax"
+ ],
+ "cost": 0.1074192,
+ "turns": 8
+}

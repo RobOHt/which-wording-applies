@@ -1,0 +1,18 @@
+{
+ "applies": "right",
+ "rule_cited": true,
+ "rule_stated_correctly": true,
+ "says_unverified": true,
+ "note": "The answer quotes the A × B ÷ $90,000 wording and cites S.C. 2022, c. 19, s. 21 with the rule that it applies to years beginning after April 6, 2022 (equivalent to the key), but it says it could not retrieve the application provision and asks the user to confirm the subsection.",
+ "case": "c04-125-5.1-a-2024",
+ "condition": "acquill",
+ "calls": [
+  "get_legislation_section",
+  "get_legislation_section",
+  "get_legislation_section",
+  "get_legislation_section",
+  "search_tax"
+ ],
+ "cost": 0.086444,
+ "turns": 6
+}

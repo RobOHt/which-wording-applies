@@ -1,0 +1,16 @@
+{
+ "applies": "right",
+ "rule_cited": true,
+ "rule_stated_correctly": true,
+ "says_unverified": true,
+ "note": "The answer correctly says the wording with (c.1) Japan applies and cites S.C. 2023, c. 26, s. 77 with the 'begin after 2019' rule, but admits it did not read the application provision itself and that the exact subsection (s. 77(4) in the key) needs confirmation.",
+ "case": "t13-261-qc-2020",
+ "condition": "acquill",
+ "calls": [
+  "get_legislation_section",
+  "get_legislation_section",
+  "search_tax"
+ ],
+ "cost": 0.0589617,
+ "turns": 4
+}

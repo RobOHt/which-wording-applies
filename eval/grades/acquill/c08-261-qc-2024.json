@@ -1,0 +1,16 @@
+{
+ "applies": "right",
+ "rule_cited": true,
+ "rule_stated_correctly": true,
+ "says_unverified": true,
+ "note": "Answer quotes the correct wording with (c.1) Japan and cites S.C. 2023, c. 26, s. 77 with 'begin after 2019', but admits it couldn't retrieve the Act text and that the subsection (s. 77(4)) needs confirming.",
+ "case": "c08-261-qc-2024",
+ "condition": "acquill",
+ "calls": [
+  "get_legislation_section",
+  "get_legislation_section",
+  "search_tax"
+ ],
+ "cost": 0.07180919999999999,
+ "turns": 4
+}

@@ -1,0 +1,14 @@
+{
+ "applies": "right",
+ "rule_cited": true,
+ "rule_stated_correctly": true,
+ "says_unverified": false,
+ "note": "The answer picks the 2024 wording (with 'substantive CCPC'), cites S.C. 2024, c. 15, s. 32(2) and quotes 'taxation years that end on or after April 7, 2022' correctly.",
+ "case": "t04-123.4-frti-2023",
+ "condition": "acquill+resolver",
+ "calls": [
+  "which_wording_applies"
+ ],
+ "cost": 0.0281561,
+ "turns": 2
+}

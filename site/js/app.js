@@ -127,6 +127,7 @@ function render(label, data, prov, res, ys, ye) {
       <div class="kicker">ITA ${esc(label)}${prov.note ? ` · ${esc(prov.note)}` : ''} · taxation year ${fmt(ys)} to ${fmt(ye)}</div>
       <h2>${esc(h)}</h2>
       <p>${esc(sub)}${keyItem ? ` Decided by ${ruleLine(keyItem)}` : ''}</p>
+      ${(res.caveats || []).map((c) => `<p class="caveat">Caveat: ${esc(c)}.</p>`).join('')}
     </div>`;
   if (res.naive_differs && res.naive.year_end >= 0) {
     html += `<div class="asof"><strong>The law as of the year-end shows a different wording.</strong> Reading ITA ${esc(label)} as of ${fmt(ye)} gives the wording in force from ${fmt(W[res.naive.year_end].in_force_from)}, which is not the one that governs this taxation year.</div>`;
@@ -151,14 +152,16 @@ function render(label, data, prov, res, ys, ye) {
         for (const am of (a.amending || []).filter((x) => x.relevant || !x.targets?.length)) {
           html += `<div class="instr">${esc(am.label)} ${esc(am.text)}${am.new_text ? ` <em>${esc(am.new_text.slice(0, 260))}${am.new_text.length > 260 ? '…' : ''}</em>` : ''}</div>`;
         }
-        if (a.source_xml) html += `<div class="src"><a href="${esc(a.source_xml)}">Amending Act XML (Justice Canada)</a> · ${esc(a.rule_source || '')}</div>`;
+        if (a.source_xml) {
+          const parl = (a.text_source || '').startsWith('Parliament');
+          html += `<div class="src"><a href="${esc(a.source_xml)}">${parl ? 'Bill as passed at royal assent (Parliament of Canada)' : 'Amending Act XML (Justice Canada)'}</a> · ${esc(a.rule_source || '')}${parl ? ' · Justice Canada has not yet published this Act as annual-statute XML' : ''}</div>`;
+        }
       }
       if (it.rule) html += `<blockquote>${esc(it.rule.label)} ${esc(it.rule.text)}</blockquote>`;
-      html += `<div class="v"><span class="badge ${it.verdict === 'yes' ? 'yes' : it.verdict === 'no' ? 'no' : 'other'}">${esc(it.verdict)}</span>${esc(it.why)}${it.exceptions ? ' The rule has an exception or proviso: read it in full.' : ''}</div>`;
+      html += `<div class="v"><span class="badge ${it.verdict === 'yes' ? 'yes' : it.verdict === 'no' ? 'no' : 'other'}">${esc(it.verdict)}</span>${esc(it.why)}.${it.exceptions ? ' The rule has an exception or proviso: read it in full.' : ''}</div>`;
     }
     html += `</div>`;
   }
-  for (const c of res.caveats || []) html += `<p class="fine">Caveat: ${esc(c)}.</p>`;
   html += `</div>`;
   // wording
   html += `<div class="section-body"><h3>The wording</h3>`;

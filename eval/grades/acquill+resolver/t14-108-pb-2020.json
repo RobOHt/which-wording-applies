@@ -1,0 +1,14 @@
+{
+ "applies": "right",
+ "rule_cited": true,
+ "rule_stated_correctly": true,
+ "says_unverified": false,
+ "note": "The answer says the June 29, 2021 wording (F in subsection 118(1.1)) applies to 2020 and cites S.C. 2021, c. 23, s. 14(2), 'applies to the 2020 and subsequent taxation years', matching the key; it does admit it did not retrieve the 2017 text, but that concerns the other wording, not the application provision.",
+ "case": "t14-108-pb-2020",
+ "condition": "acquill+resolver",
+ "calls": [
+  "which_wording_applies"
+ ],
+ "cost": 0.0234858,
+ "turns": 2
+}

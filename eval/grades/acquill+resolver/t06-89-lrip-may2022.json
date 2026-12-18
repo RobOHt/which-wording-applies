@@ -1,0 +1,13 @@
+{
+ "applies": "right",
+ "rule_cited": true,
+ "rule_stated_correctly": true,
+ "note": "The answer says the 2024-06-20 wording applies via S.C. 2024, c. 15, s. 20(3) (taxation years beginning on or after April 7, 2022), matching the key; it only notes it did not separately check which of s. 20(1) or (2) amends this definition, which is not an unverified application provision.",
+ "case": "t06-89-lrip-may2022",
+ "condition": "acquill+resolver",
+ "calls": [
+  "which_wording_applies"
+ ],
+ "cost": 0.031787,
+ "turns": 2
+}

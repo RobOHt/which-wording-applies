@@ -61,6 +61,7 @@ function amendmentsOut(change) {
     amending_instructions: (a.amending || []).filter((x) => x.relevant || !(x.targets || []).length).map((x) => `${x.label ? x.label + ' ' : ''}${x.text}`),
     application_rules: (a.rules || []).map((r) => ({ where: r.label || null, text: r.text })),
     rule_source: a.rule_source,
+    text_source: a.text_source,
     source_xml: a.source_xml,
     missing: a.missing,
   }));

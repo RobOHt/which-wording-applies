@@ -1,0 +1,19 @@
+{
+ "applies": "right",
+ "rule_cited": true,
+ "rule_stated_correctly": true,
+ "says_unverified": true,
+ "note": "The answer correctly says the $11,250 pre-amendment wording applies and cites S.C. 2022, c. 19, s. 21 with the 'begin after April 6, 2022' condition, but it admits it could not retrieve or verify the application provision text.",
+ "case": "t03-125-5.1-a-2022",
+ "condition": "acquill",
+ "calls": [
+  "get_legislation_section",
+  "get_legislation_section",
+  "get_legislation_section",
+  "get_legislation_section",
+  "get_legislation_section",
+  "search_tax"
+ ],
+ "cost": 0.1097476,
+ "turns": 7
+}

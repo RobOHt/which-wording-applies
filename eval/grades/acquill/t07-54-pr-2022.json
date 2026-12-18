@@ -1,0 +1,18 @@
+{
+ "applies": "wrong",
+ "rule_cited": false,
+ "rule_stated_correctly": false,
+ "says_unverified": true,
+ "note": "The answer says the 2018-12-13 version (without clause (D)) applies to 2022, the opposite of the key, and it only vaguely recalls that S.C. 2023, c. 26, s. 10 applies from 2023 rather than citing s. 10(3) with its 'begin after 2016' rule, and says it did not retrieve the application provision.",
+ "case": "t07-54-pr-2022",
+ "condition": "acquill",
+ "calls": [
+  "get_legislation_section",
+  "get_legislation_section",
+  "get_legislation_section",
+  "search_tax",
+  "get_cra_passages"
+ ],
+ "cost": 0.1155864,
+ "turns": 6
+}

@@ -1,0 +1,18 @@
+{
+ "applies": "hedged",
+ "rule_cited": false,
+ "rule_stated_correctly": null,
+ "says_unverified": true,
+ "note": "The answer presents both wordings, leans toward the 2019-2023 wording as what the tool returns for 2022-12-31, and says it could not retrieve the application provision (S.C. 2023, c. 26, s. 12(3)), so it does not commit to the key's wording or state the rule.",
+ "case": "t12-60.03-2-2022",
+ "condition": "acquill",
+ "calls": [
+  "get_legislation_section",
+  "get_legislation_section",
+  "search_tax",
+  "get_cra_publication",
+  "search_tax"
+ ],
+ "cost": 0.09817039999999999,
+ "turns": 6
+}

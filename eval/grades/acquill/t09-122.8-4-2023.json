@@ -1,0 +1,17 @@
+{
+ "applies": "right",
+ "rule_cited": true,
+ "rule_stated_correctly": null,
+ "says_unverified": true,
+ "note": "The answer identifies the 1.2 / 'relevant census' wording as applying and cites S.C. 2024, c. 15, s. 30, but admits it could not read the application subsection and states no actual condition.",
+ "case": "t09-122.8-4-2023",
+ "condition": "acquill",
+ "calls": [
+  "get_legislation_section",
+  "get_legislation_section",
+  "search_tax",
+  "search_tax"
+ ],
+ "cost": 0.0788031,
+ "turns": 5
+}

@@ -1,0 +1,433 @@
+[
+ {
+  "id": "t01-123.3-2022",
+  "provision": "123.3",
+  "label_h": "section 123.3",
+  "year_start": "2022-01-01",
+  "year_end": "2022-12-31",
+  "trap": true,
+  "key": {
+   "right_from": "2024-06-20",
+   "wrong_from": "2016-12-15",
+   "right_marks": "Canadian-controlled private corporation throughout the year — or a substantive CCPC at any time in the year — an amount equal",
+   "wrong_marks": "corporation that is throughout the year a Canadian-controlled private",
+   "why": "S.C. 2024, c. 15, s. 31(2) says: \"Subsection (1) applies to taxation years that end on or after April 7, 2022.\" The taxation year runs 2022-01-01 to 2022-12-31, so the amendment applies to it.",
+   "rule_cite": "S.C. 2024, c. 15, s. 31(2) (Fall Economic Statement Implementation Act, 2023, Bill C-59)",
+   "rule_text": "Subsection (1) applies to taxation years that end on or after April 7, 2022."
+  },
+  "amendment_in_force": "2024-06-20"
+ },
+ {
+  "id": "t02-123.3-2023",
+  "provision": "123.3",
+  "label_h": "section 123.3",
+  "year_start": "2023-01-01",
+  "year_end": "2023-12-31",
+  "trap": true,
+  "key": {
+   "right_from": "2024-06-20",
+   "wrong_from": "2016-12-15",
+   "right_marks": "Canadian-controlled private corporation throughout the year — or a substantive CCPC at any time in the year — an amount equal",
+   "wrong_marks": "corporation that is throughout the year a Canadian-controlled private",
+   "why": "S.C. 2024, c. 15, s. 31(2) says: \"Subsection (1) applies to taxation years that end on or after April 7, 2022.\" The taxation year runs 2023-01-01 to 2023-12-31, so the amendment applies to it.",
+   "rule_cite": "S.C. 2024, c. 15, s. 31(2) (Fall Economic Statement Implementation Act, 2023, Bill C-59)",
+   "rule_text": "Subsection (1) applies to taxation years that end on or after April 7, 2022."
+  },
+  "amendment_in_force": "2024-06-20"
+ },
+ {
+  "id": "t03-125-5.1-a-2022",
+  "provision": "125(5.1)(a)",
+  "label_h": "paragraph 125(5.1)(a)",
+  "year_start": "2022-01-01",
+  "year_end": "2022-12-31",
+  "trap": true,
+  "key": {
+   "right_from": "2019-01-01",
+   "wrong_from": "2022-12-15",
+   "right_marks": "formula A × B/$11,250 where A is",
+   "wrong_marks": "formula A × B ÷ $90,000 where A is",
+   "why": "S.C. 2022, c. 19, s. 21(2) says: \"Subsection (1) applies to taxation years that begin on or after April 7, 2022.\" The taxation year runs 2022-01-01 to 2022-12-31, so the amendment does not apply to it.",
+   "rule_cite": "S.C. 2022, c. 19, s. 21(2) (Fall Economic Statement Implementation Act, 2022, Bill C-32)",
+   "rule_text": "Subsection (1) applies to taxation years that begin on or after April 7, 2022."
+  },
+  "amendment_in_force": "2022-12-15"
+ },
+ {
+  "id": "t04-123.4-frti-2023",
+  "provision": "123.4(1) \"full rate taxable income\"",
+  "label_h": "the definition \"full rate taxable income\" in subsection 123.4(1)",
+  "year_start": "2023-01-01",
+  "year_end": "2023-12-31",
+  "trap": true,
+  "key": {
+   "right_from": "2024-06-20",
+   "wrong_from": "2013-12-12",
+   "right_marks": "corporation throughout the year or a substantive CCPC at any time in the year, the amount",
+   "wrong_marks": "(the wording without the key version's added words)",
+   "why": "S.C. 2024, c. 15, s. 32(2) says: \"Subsection (1) applies to taxation years that end on or after April 7, 2022.\" The taxation year runs 2023-01-01 to 2023-12-31, so the amendment applies to it.",
+   "rule_cite": "S.C. 2024, c. 15, s. 32(2) (Fall Economic Statement Implementation Act, 2023, Bill C-59)",
+   "rule_text": "Subsection (1) applies to taxation years that end on or after April 7, 2022."
+  },
+  "amendment_in_force": "2024-06-20"
+ },
+ {
+  "id": "t05-129-1-b-2022",
+  "provision": "129(1)(b)",
+  "label_h": "paragraph 129(1)(b)",
+  "year_start": "2022-01-01",
+  "year_end": "2022-12-31",
+  "trap": true,
+  "key": {
+   "right_from": "2024-06-20",
+   "wrong_from": "2019-01-01",
+   "right_marks": "would be allowed (i) under subsection 152(4) | reference to paragraph 152(4)(a), or (ii) under subsection 152(4.31) to assess tax payable under Part IV by the corporation for the year if the Minister has assessed the corporation’s tax payable unde",
+   "wrong_marks": "reference to paragraph 152(4)(a).",
+   "why": "S.C. 2024, c. 15, s. 40(4) says: \"Subsections (1) to (3) apply to taxation years that end on or after April 7, 2022.\" The taxation year runs 2022-01-01 to 2022-12-31, so the amendment applies to it.",
+   "rule_cite": "S.C. 2024, c. 15, s. 40(4) (Fall Economic Statement Implementation Act, 2023, Bill C-59)",
+   "rule_text": "Subsections (1) to (3) apply to taxation years that end on or after April 7, 2022."
+  },
+  "amendment_in_force": "2024-06-20"
+ },
+ {
+  "id": "t06-89-lrip-may2022",
+  "provision": "89(1) \"low rate income pool\"",
+  "label_h": "the definition \"low rate income pool\" in subsection 89(1)",
+  "year_start": "2022-05-01",
+  "year_end": "2023-04-30",
+  "trap": true,
+  "key": {
+   "right_from": "2024-06-20",
+   "wrong_from": "2019-01-01",
+   "right_marks": "if the non-CCPC was a substantive CCPC at any time in its preceding taxation year or would, but for | year) that became payable by the non-CCPC (a) in the particular | the particular time, or (b) in the preceding taxation",
+   "wrong_marks": "year) that became payable, in the particular | the particular time, by the non-CCPC, and | time, by the non-CCPC, and H is",
+   "why": "S.C. 2024, c. 15, s. 20(3) says: \"Subsections (1) and (2) apply to taxation years that begin on or after April 7, 2022.\" The taxation year runs 2022-05-01 to 2023-04-30, so the amendment applies to it.",
+   "rule_cite": "S.C. 2024, c. 15, s. 20(3) (Fall Economic Statement Implementation Act, 2023, Bill C-59)",
+   "rule_text": "Subsections (1) and (2) apply to taxation years that begin on or after April 7, 2022."
+  },
+  "amendment_in_force": "2024-06-20"
+ },
+ {
+  "id": "t07-54-pr-2022",
+  "provision": "54 \"principal residence\"",
+  "label_h": "the definition \"principal residence\" in section 54",
+  "year_start": "2022-01-01",
+  "year_end": "2022-12-31",
+  "trap": true,
+  "key": {
+   "right_from": "2023-06-22",
+   "wrong_from": "2018-12-13",
+   "right_marks": "in subclause (I), or (D) a trust (I) a specified beneficiary of which for the year is a qualifying individual for the year in respect of the trust, and (II) under which no person other than a benefici | ending in the year, and (g) a qualifying individual, for a taxation year in respect of a trust, means an individual who meets the following conditions: (i) the individual is, in the year, any of (A) t",
+   "wrong_marks": "of the trust, or (C) a trust | use and enjoyment, and (f) a particular",
+   "why": "S.C. 2023, c. 26, s. 10(3) says: \"Subsections (1) and (2) apply to taxation years that begin after 2016.\" The taxation year runs 2022-01-01 to 2022-12-31, so the amendment applies to it.",
+   "rule_cite": "S.C. 2023, c. 26, s. 10(3) (Budget Implementation Act, 2023, No. 1, Bill C-47)",
+   "rule_text": "Subsections (1) and (2) apply to taxation years that begin after 2016."
+  },
+  "amendment_in_force": "2023-06-22"
+ },
+ {
+  "id": "t08-118-7-pension-2022",
+  "provision": "118(7) \"pension income\"",
+  "label_h": "the definition \"pension income\" in subsection 118(7)",
+  "year_start": "2022-01-01",
+  "year_end": "2022-12-31",
+  "trap": true,
+  "key": {
+   "right_from": "2023-06-22",
+   "wrong_from": "2021-06-29",
+   "right_marks": "money purchase provision (as defined in subsection 147.1(1)) of | of a registered pension plan or under a specified pension plan, (iii.2)",
+   "wrong_marks": "in subparagraph (i)) payable on a periodic basis under a money | money purchase provision (within the meaning assigned by subsection 147.1(1)) of",
+   "why": "S.C. 2023, c. 26, s. 27(2) says: \"Subsection (1) applies to the 2019 and subsequent taxation years.\" The taxation year runs 2022-01-01 to 2022-12-31, so the amendment applies to it.",
+   "rule_cite": "S.C. 2023, c. 26, s. 27(2) (Budget Implementation Act, 2023, No. 1, Bill C-47)",
+   "rule_text": "Subsection (1) applies to the 2019 and subsequent taxation years."
+  },
+  "amendment_in_force": "2023-06-22"
+ },
+ {
+  "id": "t09-122.8-4-2023",
+  "provision": "122.8(4)",
+  "label_h": "subsection 122.8(4)",
+  "year_start": "2023-01-01",
+  "year_end": "2023-12-31",
+  "trap": true,
+  "key": {
+   "right_from": "2024-06-20",
+   "wrong_from": "2022-07-01",
+   "right_marks": "E is (a) 1.2, if there is | determined in the relevant census, in the relevant",
+   "wrong_marks": "E is (a) 1.1, if there is | determined in the last census published by Statistics Canada before the taxation year, in the relevant",
+   "why": "S.C. 2024, c. 15, s. 30(3) says: \"Subsections (1) and (2) apply to the 2023 and subsequent taxation years.\" The taxation year runs 2023-01-01 to 2023-12-31, so the amendment applies to it.",
+   "rule_cite": "S.C. 2024, c. 15, s. 30(3) (Fall Economic Statement Implementation Act, 2023, Bill C-59)",
+   "rule_text": "Subsections (1) and (2) apply to the 2023 and subsequent taxation years."
+  },
+  "amendment_in_force": "2024-06-20"
+ },
+ {
+  "id": "t10-233.3-sce-2022",
+  "provision": "233.3(1) \"specified Canadian entity\"",
+  "label_h": "the definition \"specified Canadian entity\" in subsection 233.3(1)",
+  "year_start": "2022-01-01",
+  "year_end": "2022-12-31",
+  "trap": true,
+  "key": {
+   "right_from": "2023-06-22",
+   "wrong_from": "2013-06-26",
+   "right_marks": "period of a member that is a non-resident person or | is a non-resident person or a taxpayer referred to in any of subparagraphs (a)(i) to (viii), is less than",
+   "wrong_marks": "(b) a partnership (other than a partnership all the members of which are taxpayers referred to in any of subparagraphs i) to (viii)) where the total | of a non-resident member, is less than | the purpose of determining a member’s share of the partnership’s income for the purpose of this paragraph. (entité",
+   "why": "S.C. 2023, c. 26, s. 66(3) says: \"Subsections (1) and (2) apply to taxation years and fiscal periods that end after August 9, 2022.\" The taxation year runs 2022-01-01 to 2022-12-31, so the amendment applies to it.",
+   "rule_cite": "S.C. 2023, c. 26, s. 66(3) (Budget Implementation Act, 2023, No. 1, Bill C-47)",
+   "rule_text": "Subsections (1) and (2) apply to taxation years and fiscal periods that end after August 9, 2022."
+  },
+  "amendment_in_force": "2023-06-22"
+ },
+ {
+  "id": "t11-110.7-1-2021",
+  "provision": "110.7(1)",
+  "label_h": "subsection 110.7(1)",
+  "year_start": "2021-01-01",
+  "year_end": "2021-12-31",
+  "trap": true,
+  "key": {
+   "right_from": "2022-06-09",
+   "wrong_from": "2016-06-22",
+   "right_marks": "which is the amount, in respect of a particular period during the taxation year, determined by the formula | year, determined by the formula A × B where A is the specified percentage | specified percentage for the particular area in",
+   "wrong_marks": "which is the product obtained by multiplying the | product obtained by multiplying the specified percentage | specified percentage for a particular area for",
+   "why": "S.C. 2022, c. 5, s. 3(4) says: \"Subsections (1) to (3) apply to the 2021 and subsequent taxation years.\" The taxation year runs 2021-01-01 to 2021-12-31, so the amendment applies to it.",
+   "rule_cite": "S.C. 2022, c. 5, s. 3(4) (Economic and Fiscal Update Implementation Act, 2021, Bill C-8)",
+   "rule_text": "Subsections (1) to (3) apply to the 2021 and subsequent taxation years."
+  },
+  "amendment_in_force": "2022-06-09"
+ },
+ {
+  "id": "t12-60.03-2-2022",
+  "provision": "60.03(2)",
+  "label_h": "subsection 60.03(2)",
+  "year_start": "2022-01-01",
+  "year_end": "2022-12-31",
+  "trap": true,
+  "key": {
+   "right_from": "2023-06-22",
+   "wrong_from": "2017-12-14",
+   "right_marks": "the pensioner’s pension income, qualified pension income or an | pension income or an amount described in subparagraph (c)(i) of the definition eligible pension income in | definition eligible pension income in subsection (1), as the case",
+   "wrong_marks": "pension income or qualified pension income, as | or qualified pension income, as the case | to the pensioner, and (ii) as qualified",
+   "why": "S.C. 2023, c. 26, s. 12(3) says: \"Subsections (1) and (2) apply to the 2015 and subsequent taxation years.\" The taxation year runs 2022-01-01 to 2022-12-31, so the amendment applies to it.",
+   "rule_cite": "S.C. 2023, c. 26, s. 12(3) (Budget Implementation Act, 2023, No. 1, Bill C-47)",
+   "rule_text": "Subsections (1) and (2) apply to the 2015 and subsequent taxation years."
+  },
+  "amendment_in_force": "2023-06-22"
+ },
+ {
+  "id": "t13-261-qc-2020",
+  "provision": "261(1) \"qualifying currency\"",
+  "label_h": "the definition \"qualifying currency\" in subsection 261(1)",
+  "year_start": "2020-01-01",
+  "year_end": "2020-12-31",
+  "trap": true,
+  "key": {
+   "right_from": "2023-06-22",
+   "wrong_from": "2017-12-14",
+   "right_marks": "the United Kingdom; (c.1) the currency of Japan; (d) the currency",
+   "wrong_marks": "(the wording without the key version's added words)",
+   "why": "S.C. 2023, c. 26, s. 77(4) says: \"Subsection (1) applies to taxation years that begin after 2019.\" The taxation year runs 2020-01-01 to 2020-12-31, so the amendment applies to it.",
+   "rule_cite": "S.C. 2023, c. 26, s. 77(4) (Budget Implementation Act, 2023, No. 1, Bill C-47)",
+   "rule_text": "Subsection (1) applies to taxation years that begin after 2019."
+  },
+  "amendment_in_force": "2023-06-22"
+ },
+ {
+  "id": "t14-108-pb-2020",
+  "provision": "108(1) \"preferred beneficiary\"",
+  "label_h": "the definition \"preferred beneficiary\" in subsection 108(1)",
+  "year_start": "2020-01-01",
+  "year_end": "2020-12-31",
+  "trap": true,
+  "key": {
+   "right_from": "2021-06-29",
+   "wrong_from": "2017-12-14",
+   "right_marks": "exceed the amount determined for F in subsection 118(1.1) | F in subsection 118(1.1) for the year,",
+   "wrong_marks": "exceed the amount used under paragraph (c) of the description of B in subsection 118(1) | B in subsection 118(1) for the year,",
+   "why": "S.C. 2021, c. 23, s. 14(2) says: \"Subsection (1) applies to the 2020 and subsequent taxation years.\" The taxation year runs 2020-01-01 to 2020-12-31, so the amendment applies to it.",
+   "rule_cite": "S.C. 2021, c. 23, s. 14(2) (Budget Implementation Act, 2021, No. 1, Bill C-30)",
+   "rule_text": "Subsection (1) applies to the 2020 and subsequent taxation years."
+  },
+  "amendment_in_force": "2021-06-29"
+ },
+ {
+  "id": "t15-13-7-i-2021",
+  "provision": "13(7)(i)",
+  "label_h": "paragraph 13(7)(i)",
+  "year_start": "2021-01-01",
+  "year_end": "2021-12-31",
+  "trap": true,
+  "key": {
+   "right_from": "2022-06-23",
+   "wrong_from": "2021-06-29",
+   "right_marks": "exceeds the prescribed amount in subsection 7307(1.1) of the Income Tax Regulations, or if the cost of a passenger vehicle that was, at any time, designated immediate expensing property as defined in  | to the prescribed amount under subsection 7307(1) or (1.1), as the case may be, and (ii) for",
+   "wrong_marks": "exceeds the prescribed amount, (i) the capital | to the prescribed amount, and (ii) for",
+   "why": "S.C. 2022, c. 10, s. 3(3) says: \"Subsections (1) and (2) are deemed to have come into force for taxation years ending on or after April 19, 2021.\" The taxation year runs 2021-01-01 to 2021-12-31, so the amendment applies to it.",
+   "rule_cite": "S.C. 2022, c. 10, s. 3(3) (Budget Implementation Act, 2022, No. 1, Bill C-19)",
+   "rule_text": "Subsections (1) and (2) are deemed to have come into force for taxation years ending on or after April 19, 2021."
+  },
+  "amendment_in_force": "2022-06-23"
+ },
+ {
+  "id": "t16-125-5.1-a-short2022",
+  "provision": "125(5.1)(a)",
+  "label_h": "paragraph 125(5.1)(a)",
+  "year_start": "2022-05-01",
+  "year_end": "2022-11-30",
+  "trap": true,
+  "key": {
+   "right_from": "2022-12-15",
+   "wrong_from": "2019-01-01",
+   "right_marks": "formula A × B ÷ $90,000 where A is",
+   "wrong_marks": "formula A × B/$11,250 where A is",
+   "why": "S.C. 2022, c. 19, s. 21(2) says: \"Subsection (1) applies to taxation years that begin on or after April 7, 2022.\" The taxation year runs 2022-05-01 to 2022-11-30, so the amendment applies to it.",
+   "rule_cite": "S.C. 2022, c. 19, s. 21(2) (Fall Economic Statement Implementation Act, 2022, Bill C-32)",
+   "rule_text": "Subsection (1) applies to taxation years that begin on or after April 7, 2022."
+  },
+  "amendment_in_force": "2022-12-15"
+ },
+ {
+  "id": "c01-123.3-2021",
+  "provision": "123.3",
+  "label_h": "section 123.3",
+  "year_start": "2021-01-01",
+  "year_end": "2021-12-31",
+  "trap": false,
+  "key": {
+   "right_from": "2016-12-15",
+   "wrong_from": "2024-06-20",
+   "right_marks": "corporation that is throughout the year a Canadian-controlled private",
+   "wrong_marks": "Canadian-controlled private corporation throughout the year — or a substantive CCPC at any time in the year — an amount equal",
+   "why": "S.C. 2024, c. 15, s. 31(2) says: \"Subsection (1) applies to taxation years that end on or after April 7, 2022.\" The taxation year runs 2021-01-01 to 2021-12-31, so the amendment does not apply to it.",
+   "rule_cite": "S.C. 2024, c. 15, s. 31(2) (Fall Economic Statement Implementation Act, 2023, Bill C-59)",
+   "rule_text": "Subsection (1) applies to taxation years that end on or after April 7, 2022."
+  },
+  "amendment_in_force": "2024-06-20"
+ },
+ {
+  "id": "c02-123.3-2025",
+  "provision": "123.3",
+  "label_h": "section 123.3",
+  "year_start": "2025-01-01",
+  "year_end": "2025-12-31",
+  "trap": false,
+  "key": {
+   "right_from": "2024-06-20",
+   "wrong_from": "2016-12-15",
+   "right_marks": "Canadian-controlled private corporation throughout the year — or a substantive CCPC at any time in the year — an amount equal",
+   "wrong_marks": "corporation that is throughout the year a Canadian-controlled private",
+   "why": "S.C. 2024, c. 15, s. 31(2) says: \"Subsection (1) applies to taxation years that end on or after April 7, 2022.\" The taxation year runs 2025-01-01 to 2025-12-31, so the amendment applies to it.",
+   "rule_cite": "S.C. 2024, c. 15, s. 31(2) (Fall Economic Statement Implementation Act, 2023, Bill C-59)",
+   "rule_text": "Subsection (1) applies to taxation years that end on or after April 7, 2022."
+  },
+  "amendment_in_force": "2024-06-20"
+ },
+ {
+  "id": "c03-125-5.1-a-2021",
+  "provision": "125(5.1)(a)",
+  "label_h": "paragraph 125(5.1)(a)",
+  "year_start": "2021-01-01",
+  "year_end": "2021-12-31",
+  "trap": false,
+  "key": {
+   "right_from": "2019-01-01",
+   "wrong_from": "2022-12-15",
+   "right_marks": "formula A × B/$11,250 where A is",
+   "wrong_marks": "formula A × B ÷ $90,000 where A is",
+   "why": "S.C. 2022, c. 19, s. 21(2) says: \"Subsection (1) applies to taxation years that begin on or after April 7, 2022.\" The taxation year runs 2021-01-01 to 2021-12-31, so the amendment does not apply to it.",
+   "rule_cite": "S.C. 2022, c. 19, s. 21(2) (Fall Economic Statement Implementation Act, 2022, Bill C-32)",
+   "rule_text": "Subsection (1) applies to taxation years that begin on or after April 7, 2022."
+  },
+  "amendment_in_force": "2022-12-15"
+ },
+ {
+  "id": "c04-125-5.1-a-2024",
+  "provision": "125(5.1)(a)",
+  "label_h": "paragraph 125(5.1)(a)",
+  "year_start": "2024-01-01",
+  "year_end": "2024-12-31",
+  "trap": false,
+  "key": {
+   "right_from": "2022-12-15",
+   "wrong_from": "2019-01-01",
+   "right_marks": "formula A × B ÷ $90,000 where A is",
+   "wrong_marks": "formula A × B/$11,250 where A is",
+   "why": "S.C. 2022, c. 19, s. 21(2) says: \"Subsection (1) applies to taxation years that begin on or after April 7, 2022.\" The taxation year runs 2024-01-01 to 2024-12-31, so the amendment applies to it.",
+   "rule_cite": "S.C. 2022, c. 19, s. 21(2) (Fall Economic Statement Implementation Act, 2022, Bill C-32)",
+   "rule_text": "Subsection (1) applies to taxation years that begin on or after April 7, 2022."
+  },
+  "amendment_in_force": "2022-12-15"
+ },
+ {
+  "id": "c05-89-lrip-2022",
+  "provision": "89(1) \"low rate income pool\"",
+  "label_h": "the definition \"low rate income pool\" in subsection 89(1)",
+  "year_start": "2022-01-01",
+  "year_end": "2022-12-31",
+  "trap": false,
+  "key": {
+   "right_from": "2019-01-01",
+   "wrong_from": "2024-06-20",
+   "right_marks": "year) that became payable, in the particular | the particular time, by the non-CCPC, and | time, by the non-CCPC, and H is",
+   "wrong_marks": "if the non-CCPC was a substantive CCPC at any time in its preceding taxation year or would, but for | year) that became payable by the non-CCPC (a) in the particular | the particular time, or (b) in the preceding taxation",
+   "why": "S.C. 2024, c. 15, s. 20(3) says: \"Subsections (1) and (2) apply to taxation years that begin on or after April 7, 2022.\" The taxation year runs 2022-01-01 to 2022-12-31, so the amendment does not apply to it.",
+   "rule_cite": "S.C. 2024, c. 15, s. 20(3) (Fall Economic Statement Implementation Act, 2023, Bill C-59)",
+   "rule_text": "Subsections (1) and (2) apply to taxation years that begin on or after April 7, 2022."
+  },
+  "amendment_in_force": "2024-06-20"
+ },
+ {
+  "id": "c06-233.3-sce-2021",
+  "provision": "233.3(1) \"specified Canadian entity\"",
+  "label_h": "the definition \"specified Canadian entity\" in subsection 233.3(1)",
+  "year_start": "2021-01-01",
+  "year_end": "2021-12-31",
+  "trap": false,
+  "key": {
+   "right_from": "2013-06-26",
+   "wrong_from": "2023-06-22",
+   "right_marks": "(b) a partnership (other than a partnership all the members of which are taxpayers referred to in any of subparagraphs i) to (viii)) where the total | of a non-resident member, is less than | the purpose of determining a member’s share of the partnership’s income for the purpose of this paragraph. (entité",
+   "wrong_marks": "period of a member that is a non-resident person or | is a non-resident person or a taxpayer referred to in any of subparagraphs (a)(i) to (viii), is less than",
+   "why": "S.C. 2023, c. 26, s. 66(3) says: \"Subsections (1) and (2) apply to taxation years and fiscal periods that end after August 9, 2022.\" The taxation year runs 2021-01-01 to 2021-12-31, so the amendment does not apply to it.",
+   "rule_cite": "S.C. 2023, c. 26, s. 66(3) (Budget Implementation Act, 2023, No. 1, Bill C-47)",
+   "rule_text": "Subsections (1) and (2) apply to taxation years and fiscal periods that end after August 9, 2022."
+  },
+  "amendment_in_force": "2023-06-22"
+ },
+ {
+  "id": "c07-18-1-h-2024",
+  "provision": "18(1)(h)",
+  "label_h": "paragraph 18(1)(h)",
+  "year_start": "2024-01-01",
+  "year_end": "2024-12-31",
+  "trap": false,
+  "key": {
+   "right_from": "2018-12-13",
+   "wrong_from": "none (this provision has one wording in every consolidation since 2021)",
+   "right_marks": "(h) personal or living expenses of the taxpayer, other than travel expenses incurred by the taxpayer while away from home in the course of carrying on the taxpayer’s business;",
+   "wrong_marks": "any claim that a different or amended wording applies",
+   "why": "No amendment to this provision has been consolidated since 2021, so the current wording governs.",
+   "rule_cite": "none needed",
+   "rule_text": "(no amendment)"
+  }
+ },
+ {
+  "id": "c08-261-qc-2024",
+  "provision": "261(1) \"qualifying currency\"",
+  "label_h": "the definition \"qualifying currency\" in subsection 261(1)",
+  "year_start": "2024-01-01",
+  "year_end": "2024-12-31",
+  "trap": false,
+  "key": {
+   "right_from": "2023-06-22",
+   "wrong_from": "2017-12-14",
+   "right_marks": "the United Kingdom; (c.1) the currency of Japan; (d) the currency",
+   "wrong_marks": "(the wording without the key version's added words)",
+   "why": "S.C. 2023, c. 26, s. 77(4) says: \"Subsection (1) applies to taxation years that begin after 2019.\" The taxation year runs 2024-01-01 to 2024-12-31, so the amendment applies to it.",
+   "rule_cite": "S.C. 2023, c. 26, s. 77(4) (Budget Implementation Act, 2023, No. 1, Bill C-47)",
+   "rule_text": "Subsection (1) applies to taxation years that begin after 2019."
+  },
+  "amendment_in_force": "2023-06-22"
+ }
+]

@@ -1,0 +1,14 @@
+{
+ "applies": "right",
+ "rule_cited": true,
+ "rule_stated_correctly": true,
+ "says_unverified": false,
+ "note": "The answer says the 2023-06-22 wording applies and cites S.C. 2023, c. 26, s. 27(2) ('2019 and subsequent taxation years'), though its quoted text places 'money purchase provision (as defined in subsection 147.1(1))' in (iii.1) rather than the key's (iii.2) and it only generically advises verifying against the official statute.",
+ "case": "t08-118-7-pension-2022",
+ "condition": "acquill+resolver",
+ "calls": [
+  "which_wording_applies"
+ ],
+ "cost": 0.0304435,
+ "turns": 2
+}

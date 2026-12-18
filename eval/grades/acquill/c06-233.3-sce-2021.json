@@ -1,0 +1,18 @@
+{
+ "applies": "hedged",
+ "rule_cited": false,
+ "rule_stated_correctly": null,
+ "says_unverified": true,
+ "note": "The answer quotes the 2013-06-26 wording as the likely text for 2021 but explicitly declines to commit, and it never states the S.C. 2023, c. 26, s. 66(3) rule (taxation years ending after August 9, 2022). It names only s. 66 generally and says the application provision could not be retrieved.",
+ "case": "c06-233.3-sce-2021",
+ "condition": "acquill",
+ "calls": [
+  "get_legislation_section",
+  "get_legislation_section",
+  "search_tax",
+  "get_cra_publication",
+  "search_tax"
+ ],
+ "cost": 0.0960038,
+ "turns": 6
+}

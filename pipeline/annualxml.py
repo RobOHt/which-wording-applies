@@ -51,6 +51,8 @@ def sub_record(el) -> dict:
             text.append(norm(" ".join(x for x in (inline_text(cc) if local(cc.tag) in ("Label", "Text") else "" for cc in c.iter()) if x)))
         elif t.startswith("Continued"):
             text.append(inline_text(c))
+        elif t == "FormulaGroup":
+            text.append(norm(" ".join(inline_text(x) for x in c.iter() if local(x.tag) in ("FormulaText", "FormulaConnector", "FormulaTerm") or (local(x.tag) == "Text"))))
     m = re.match(r"\((\d+(?:\.\d+)?)\)", lab)
     return {
         "label": lab,

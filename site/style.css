@@ -51,6 +51,7 @@ a { color: var(--accent); }
 .verdict .kicker { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); margin-bottom: 4px; }
 .verdict h2 { margin: 0; font-family: var(--serif); font-size: 1.45rem; font-weight: 600; }
 .verdict p { margin: 6px 0 0; }
+.verdict .caveat { font-size: 0.9rem; color: #6b4a00; margin-top: 8px; }
 .asof { padding: 12px 20px; background: var(--bad-wash); border-bottom: 1px solid var(--line); color: #6d1f1a; font-size: 0.95rem; }
 .asof strong { color: var(--bad); }
 .section-body { padding: 16px 20px; }

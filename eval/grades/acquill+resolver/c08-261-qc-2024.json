@@ -1,0 +1,14 @@
+{
+ "applies": "right",
+ "rule_cited": true,
+ "rule_stated_correctly": true,
+ "says_unverified": false,
+ "note": "The answer quotes the 2023-06-22 wording (including UK, (c.1) Japan, (d) Australia) and cites S.C. 2023, c. 26, s. 77(4) 'taxation years that begin after 2019', matching the key; its advice to confirm against the official statute is a generic caveat, not a failure to verify.",
+ "case": "c08-261-qc-2024",
+ "condition": "acquill+resolver",
+ "calls": [
+  "which_wording_applies"
+ ],
+ "cost": 0.017358199999999997,
+ "turns": 2
+}

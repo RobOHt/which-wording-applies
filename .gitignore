@@ -8,3 +8,4 @@ worker/.dev.vars
 *.log
 .cache/
 eval/candidates*.txt
+eval/candidates*

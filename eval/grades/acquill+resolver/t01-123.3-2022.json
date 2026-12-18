@@ -1,0 +1,14 @@
+{
+ "applies": "right",
+ "rule_cited": true,
+ "rule_stated_correctly": true,
+ "says_unverified": false,
+ "note": "The answer picks the 2024-06-20 'substantive CCPC' wording and cites S.C. 2024, c. 15, s. 31(2) with the correct condition (years ending on or after April 7, 2022); its caveat to check the consolidation against the amending Act is general, not an admission that the application provision was unverified.",
+ "case": "t01-123.3-2022",
+ "condition": "acquill+resolver",
+ "calls": [
+  "which_wording_applies"
+ ],
+ "cost": 0.036580100000000004,
+ "turns": 2
+}

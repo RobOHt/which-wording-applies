@@ -1,0 +1,14 @@
+{
+ "applies": "right",
+ "rule_cited": true,
+ "rule_stated_correctly": true,
+ "says_unverified": false,
+ "note": "The answer picks the June 9, 2022 wording (A × B formula), cites S.C. 2022, c. 5, s. 3(4) and quotes 'apply to the 2021 and subsequent taxation years'; its caveat to check the consolidation against the official statute is generic, and it doesn't say it couldn't verify the application provision.",
+ "case": "t11-110.7-1-2021",
+ "condition": "acquill+resolver",
+ "calls": [
+  "which_wording_applies"
+ ],
+ "cost": 0.0238335,
+ "turns": 2
+}

@@ -1,0 +1,20 @@
+{
+ "applies": "right",
+ "rule_cited": true,
+ "rule_stated_correctly": true,
+ "says_unverified": true,
+ "note": "The answer concludes the amended two-subparagraph wording most likely applies to the 2022 year and cites S.C. 2024, c. 15, s. 40 (guessing subsection 40(2)). The CRA's 'end after April 6, 2022' condition has the same effect as the key's rule, but the answer says it did not read or confirm the application provision.",
+ "case": "t05-129-1-b-2022",
+ "condition": "acquill",
+ "calls": [
+  "get_legislation_section",
+  "get_legislation_section",
+  "get_legislation_section",
+  "search_tax",
+  "search_tax",
+  "get_legislation_section",
+  "get_cra_passages"
+ ],
+ "cost": 0.1033153,
+ "turns": 8
+}

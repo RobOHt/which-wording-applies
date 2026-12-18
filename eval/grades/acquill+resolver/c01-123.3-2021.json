@@ -1,0 +1,14 @@
+{
+ "applies": "right",
+ "rule_cited": true,
+ "rule_stated_correctly": true,
+ "says_unverified": false,
+ "note": "The answer picks the 2016-12-15 wording and cites S.C. 2024, c. 15, s. 31(2) (years ending on or after April 7, 2022) as the reason the 2024 amendment doesn't reach the 2021 year.",
+ "case": "c01-123.3-2021",
+ "condition": "acquill+resolver",
+ "calls": [
+  "which_wording_applies"
+ ],
+ "cost": 0.020853200000000002,
+ "turns": 2
+}

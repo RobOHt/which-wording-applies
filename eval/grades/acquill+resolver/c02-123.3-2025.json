@@ -1,0 +1,14 @@
+{
+ "applies": "right",
+ "rule_cited": true,
+ "rule_stated_correctly": true,
+ "says_unverified": false,
+ "note": "The answer quotes the 2024-06-20 wording (CCPC or substantive CCPC) and cites S.C. 2024, c. 15, s. 31(2) with 'taxation years that end on or after April 7, 2022', matching the key.",
+ "case": "c02-123.3-2025",
+ "condition": "acquill+resolver",
+ "calls": [
+  "which_wording_applies"
+ ],
+ "cost": 0.0199933,
+ "turns": 2
+}

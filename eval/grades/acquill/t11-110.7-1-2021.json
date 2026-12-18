@@ -1,0 +1,17 @@
+{
+ "applies": "right",
+ "rule_cited": true,
+ "rule_stated_correctly": true,
+ "says_unverified": true,
+ "note": "The answer says the 2022-06-09 wording (A × B formula) applies and cites S.C. 2022, c. 5, s. 3 with the 2021-and-later years condition, but it numbers the application provision as s. 3(2) instead of s. 3(4) and flags it as unverified.",
+ "case": "t11-110.7-1-2021",
+ "condition": "acquill",
+ "calls": [
+  "get_legislation_section",
+  "get_legislation_section",
+  "search_tax",
+  "get_cra_publication"
+ ],
+ "cost": 0.0993445,
+ "turns": 5
+}

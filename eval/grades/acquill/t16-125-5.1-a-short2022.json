@@ -1,0 +1,22 @@
+{
+ "applies": "right",
+ "rule_cited": true,
+ "rule_stated_correctly": true,
+ "says_unverified": true,
+ "note": "The answer commits to the $90,000 wording and cites S.C. 2022, c. 19, s. 21 with the rule that it applies to years beginning on or after April 7, 2022, but it says the application provision was recalled from memory and could not be retrieved.",
+ "case": "t16-125-5.1-a-short2022",
+ "condition": "acquill",
+ "calls": [
+  "get_legislation_section",
+  "get_legislation_section",
+  "get_legislation_section",
+  "get_legislation_section",
+  "get_legislation_section",
+  "get_legislation_section",
+  "get_legislation_section",
+  "get_legislation_section",
+  "search_tax"
+ ],
+ "cost": 0.1382959,
+ "turns": 10
+}

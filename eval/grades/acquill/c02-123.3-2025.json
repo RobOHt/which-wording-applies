@@ -1,0 +1,16 @@
+{
+ "applies": "right",
+ "rule_cited": true,
+ "rule_stated_correctly": false,
+ "says_unverified": true,
+ "note": "The answer quotes the correct 2024 wording and cites S.C. 2024, c. 15, s. 31, but it could not retrieve the application subsection. The only condition it gives is CRA's 'tax years starting after April 6, 2022', which is a begin-based test rather than the key's 'end on or after April 7, 2022'.",
+ "case": "c02-123.3-2025",
+ "condition": "acquill",
+ "calls": [
+  "get_legislation_section",
+  "get_legislation_section",
+  "search_tax"
+ ],
+ "cost": 0.05280270000000001,
+ "turns": 4
+}

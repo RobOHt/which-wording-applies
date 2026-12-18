@@ -1,0 +1,14 @@
+{
+ "applies": "right",
+ "rule_cited": true,
+ "rule_stated_correctly": true,
+ "says_unverified": false,
+ "note": "The answer picks the 2019 wording (A × B/$11,250) and cites S.C. 2022, c. 19, s. 21(2) with the correct 'begin on or after April 7, 2022' condition. Its caveat that the 2019 enactment's own application rule wasn't retrieved does not touch the governing rule in the key.",
+ "case": "c03-125-5.1-a-2021",
+ "condition": "acquill+resolver",
+ "calls": [
+  "which_wording_applies"
+ ],
+ "cost": 0.024522800000000004,
+ "turns": 2
+}

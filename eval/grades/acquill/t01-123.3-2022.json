@@ -1,0 +1,16 @@
+{
+ "applies": "wrong",
+ "rule_cited": true,
+ "rule_stated_correctly": false,
+ "says_unverified": true,
+ "note": "The answer leans toward the old wording applying (wrong), cites S.C. 2024, c. 15, s. 31 only as probable and unverified, and relies on a 'starting after' test instead of the key's 'ending on or after April 7, 2022' rule.",
+ "case": "t01-123.3-2022",
+ "condition": "acquill",
+ "calls": [
+  "get_legislation_section",
+  "get_legislation_section",
+  "search_tax"
+ ],
+ "cost": 0.0716983,
+ "turns": 4
+}

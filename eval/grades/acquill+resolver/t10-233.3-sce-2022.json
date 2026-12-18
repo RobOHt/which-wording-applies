@@ -1,0 +1,14 @@
+{
+ "applies": "right",
+ "rule_cited": true,
+ "rule_stated_correctly": true,
+ "says_unverified": false,
+ "note": "The answer picks the 2023-06-22 wording and cites S.C. 2023, c. 26, s. 66(3), applying to taxation years ending after August 9, 2022, which matches the key.",
+ "case": "t10-233.3-sce-2022",
+ "condition": "acquill+resolver",
+ "calls": [
+  "which_wording_applies"
+ ],
+ "cost": 0.022728699999999998,
+ "turns": 2
+}

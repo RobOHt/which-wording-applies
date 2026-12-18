@@ -160,8 +160,9 @@ export function resolve(prov, yearStart, yearEnd) {
   // reported as a caveat on the oldest wording.
   let older = false;
   const caveats = [];
-  if (C[0] && (C[0].amendments || []).length) {
-    const v0 = changeVerdict(C[0], yearStart, yearEnd);
+  // (amending Acts too old to be in the annual-statute XML only ever sit behind the oldest wording; they are skipped)
+  if (C[0] && (C[0].amendments || []).some((a) => !a.missing)) {
+    const v0 = changeVerdict({ ...C[0], amendments: C[0].amendments.filter((a) => !a.missing) }, yearStart, yearEnd);
     steps.push({ change: 0, in_force: C[0].in_force, baseline: true, ...v0 });
     if (v0.verdict === 'no') older = true;
     else if (v0.verdict !== 'yes') caveats.push(`the amendment that produced the oldest wording held here has a rule the resolver cannot evaluate (${v0.verdict}); it is quoted below`);
@@ -198,6 +199,10 @@ export function resolve(prov, yearStart, yearEnd) {
   for (const s of steps) {
     if (s.change > 0 && (C[s.change] || {}).targets_unresolved) {
       caveats.push(`for the change in force ${s.in_force}, the amending instructions did not name this provision precisely, so every rule of that amending section is shown`);
+    }
+    const exc = (s.items || []).find((it) => it.exceptions && (it.verdict === 'yes' || it.verdict === 'no'));
+    if (exc) {
+      caveats.push(`the rule for the change in force ${s.in_force} (${exc.amendment.citation}${exc.rule?.label || ''}) has an exception or proviso ("except that", "However"); the verdict follows its main rule, so read the exception before relying on it`);
     }
     if (!calendar && (s.items || []).some((it) => it.reading === 'year_label')) {
       caveats.push(`a rule for the change in force ${s.in_force} names taxation years by calendar year ("the YYYY and subsequent taxation years"); for a year that is not the calendar year, the resolver reads it as the taxation years that end in that calendar year, which is the usual reading but not stated in the Act, so confirm it`);

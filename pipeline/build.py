@@ -122,6 +122,80 @@ def related(target: str, prov: str) -> bool:
 
 
 # ---------------------------------------------------------------- annual statutes
+PARL = "https://www.parl.ca"
+PARL_SESSIONS = {2025: ["45-1", "44-1"], 2026: ["45-1"], 2027: ["45-1"]}  # sessions that can enact a given year's chapters
+UA = {"User-Agent": "which-wording-applies/0.1 (+https://github.com/RobOHt/which-wording-applies)"}
+
+
+def http_get(url: str, cache_dir: str, name: str) -> bytes | None:
+    """GET with an on-disk cache (bills and LEGISinfo records never change once a bill has royal assent)."""
+    import urllib.error
+    import urllib.request
+    os.makedirs(cache_dir, exist_ok=True)
+    f = os.path.join(cache_dir, re.sub(r"[^A-Za-z0-9_.-]", "_", name))
+    if os.path.exists(f) and os.path.getsize(f) > 0:
+        return open(f, "rb").read()
+    try:
+        with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
+            data = r.read()
+    except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError):
+        return None
+    open(f, "wb").write(data)
+    return data
+
+
+class ParlBills:
+    """Amending Acts that Justice Canada has not yet published as annual-statute XML, read from the Parliament of
+    Canada's text of the bill as passed at royal assent (same Bill Exchange XML). Chapter numbers come from LEGISinfo."""
+
+    def __init__(self, cache_dir: str):
+        self.cache_dir = cache_dir
+        self.by_chapter: dict[tuple[int, int], dict] | None = None
+
+    def _index(self, year: int):
+        if self.by_chapter is None:
+            self.by_chapter = {}
+        for ps in PARL_SESSIONS.get(year, []):
+            raw = http_get(f"{PARL}/legisinfo/en/bills/json?parlsession={ps}", self.cache_dir, f"session-{ps}.json")
+            if not raw:
+                continue
+            for b in json.loads(raw):
+                ra = (b.get("ReceivedRoyalAssentDateTime") or "")[:4]
+                if ra != str(year) or not (b.get("BillDocumentTypeNameEn") or "").startswith("House Government"):
+                    continue
+                code = b["NumberCode"]
+                one = http_get(f"{PARL}/legisinfo/en/bill/{ps}/{code.lower()}/json", self.cache_dir, f"bill-{ps}-{code}.json")
+                if not one:
+                    continue
+                d = json.loads(one)[0]
+                if d.get("StatuteYear") and d.get("StatuteChapter"):
+                    pubs = d.get("Publications") or []
+                    n = next((i + 1 for i, p in enumerate(pubs) if p.get("PublicationTypeNameEn") == "Royal Assent"), len(pubs))
+                    self.by_chapter[(int(d["StatuteYear"]), int(d["StatuteChapter"]))] = {"session": ps, "code": code, "version": n,
+                                                                                         "title": d.get("ShortTitleEn") or d.get("LongTitleEn"),
+                                                                                         "assent": (d.get("ReceivedRoyalAssentDateTime") or "")[:10] or None}
+
+    def get(self, year: int, chapter: int) -> dict | None:
+        if self.by_chapter is None or not any(k[0] == year for k in self.by_chapter):
+            self._index(year)
+        b = (self.by_chapter or {}).get((year, chapter))
+        if not b:
+            return None
+        p, s = b["session"].split("-")
+        url = f"{PARL}/Content/Bills/{p}{s}/Government/{b['code']}/{b['code']}_{b['version']}/{b['code']}_E.xml"
+        raw = http_get(url, self.cache_dir, f"{b['session']}-{b['code']}_{b['version']}_E.xml")
+        if not raw:
+            return None
+        st = parse_annual(raw)
+        if not st["info"].get("assent"):
+            st["info"]["assent"] = b.get("assent")
+        if not st["info"].get("short_title"):
+            st["info"]["short_title"] = b.get("title")
+        st["url"] = url
+        st["source"] = f"Parliament of Canada, Bill {b['code']} ({b['session']}) as passed at royal assent; Justice Canada has not yet published S.C. {year}, c. {chapter} as annual-statute XML"
+        return st
+
+
 class Statutes:
     def __init__(self):
         self.cache: dict[tuple[int, int], dict | None] = {}
@@ -132,6 +206,7 @@ class Statutes:
             if m:
                 self.paths[(int(m.group(1)), int(m.group(2)))] = n
         self.sha = git("rev-parse", "HEAD").strip()
+        self.parl = ParlBills(os.environ.get("PARL_CACHE", os.path.join(os.path.dirname(gitdata_repo()), "parl")))
 
     def get(self, year: int, chapter: int) -> dict | None:
         key = (year, chapter)
@@ -139,12 +214,14 @@ class Statutes:
             return self.cache[key]
         path = self.paths.get(key)
         if not path:
-            self.cache[key] = None
-            return None
+            st = self.parl.get(year, chapter) if year >= 2025 else None
+            self.cache[key] = st
+            return st
         raw = batch_read([path])[path]
         st = parse_annual(raw)
         st["path"] = path
         st["url"] = f"{BLOB}/{self.sha}/{path}"
+        st["source"] = "Justice Canada annual statutes XML"
         self.cache[key] = st
         return st
 
@@ -186,6 +263,7 @@ def amendment_record(st: dict, num: str, prov: str) -> dict:
         "assent": info.get("assent"),
         "section": num,
         "source_xml": st["url"],
+        "text_source": st.get("source"),
         "amending": [],
         "rules": [],
         "rule_source": None,

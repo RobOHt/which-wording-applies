@@ -1,0 +1,24 @@
+{
+ "applies": "wrong",
+ "rule_cited": false,
+ "rule_stated_correctly": null,
+ "says_unverified": true,
+ "note": "The answer quotes the 2021-06-29 version (with 'within the meaning assigned by subsection 147.1(1)') as applying to 2022, not the 2023-06-22 version, and cites S.C. 2021, c. 23, s. 19 rather than S.C. 2023, c. 26, s. 27(2), without verifying any application rule.",
+ "case": "t08-118-7-pension-2022",
+ "condition": "acquill",
+ "calls": [
+  "get_legislation_section",
+  "get_legislation_section",
+  "get_legislation_section",
+  "get_legislation_section",
+  "search_tax",
+  "get_legislation_section",
+  "get_legislation_section",
+  "search_tax",
+  "get_legislation_section",
+  "search_tax",
+  "get_cra_publication"
+ ],
+ "cost": 0.1690605,
+ "turns": 12
+}

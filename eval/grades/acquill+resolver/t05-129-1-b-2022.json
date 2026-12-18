@@ -1,0 +1,14 @@
+{
+ "applies": "right",
+ "rule_cited": true,
+ "rule_stated_correctly": true,
+ "says_unverified": false,
+ "note": "The answer picks the June 20, 2024 wording and cites S.C. 2024, c. 15, s. 40(4), which applies to taxation years ending on or after April 7, 2022, matching the key.",
+ "case": "t05-129-1-b-2022",
+ "condition": "acquill+resolver",
+ "calls": [
+  "which_wording_applies"
+ ],
+ "cost": 0.02076,
+ "turns": 2
+}

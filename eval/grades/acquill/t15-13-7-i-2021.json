@@ -1,0 +1,22 @@
+{
+ "applies": "right",
+ "rule_cited": true,
+ "rule_stated_correctly": true,
+ "says_unverified": true,
+ "note": "The answer picks the post-2022 wording (the lead-in covering DIEP and 7307(1.1)) and cites S.C. 2022, c. 10, s. 3(2) as deemed in force for taxation years ending on or after April 19, 2021, which has the same effect as the key's s. 3(3). It says it did not read the amending Acts and asks the user to confirm them.",
+ "case": "t15-13-7-i-2021",
+ "condition": "acquill",
+ "calls": [
+  "get_legislation_section",
+  "get_legislation_section",
+  "get_legislation_section",
+  "get_legislation_section",
+  "get_legislation_section",
+  "search_tax",
+  "get_legislation_section",
+  "search_tax",
+  "get_legislation_section"
+ ],
+ "cost": 0.160231,
+ "turns": 10
+}

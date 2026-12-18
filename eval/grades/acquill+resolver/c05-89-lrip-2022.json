@@ -1,0 +1,14 @@
+{
+ "applies": "right",
+ "rule_cited": true,
+ "rule_stated_correctly": true,
+ "says_unverified": true,
+ "note": "The answer picks the 2019 wording and cites S.C. 2024, c. 15, s. 20(3) (taxation years beginning on or after April 7, 2022), but it says it could not confirm the amending Act that introduced the 2019 version.",
+ "case": "c05-89-lrip-2022",
+ "condition": "acquill+resolver",
+ "calls": [
+  "which_wording_applies"
+ ],
+ "cost": 0.0311257,
+ "turns": 2
+}

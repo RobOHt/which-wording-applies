@@ -1,0 +1,14 @@
+{
+ "applies": "right",
+ "rule_cited": true,
+ "rule_stated_correctly": true,
+ "says_unverified": false,
+ "note": "The answer picks the June 23, 2022 wording and cites S.C. 2022, c. 10, s. 3(3) with the correct 'taxation years ending on or after April 19, 2021' condition; its caveat that it did not read the amending Act is a general disclaimer, not a failure to verify the application provision.",
+ "case": "t15-13-7-i-2021",
+ "condition": "acquill+resolver",
+ "calls": [
+  "which_wording_applies"
+ ],
+ "cost": 0.0291434,
+ "turns": 2
+}

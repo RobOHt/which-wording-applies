@@ -1,0 +1,14 @@
+{
+ "applies": "right",
+ "rule_cited": true,
+ "rule_stated_correctly": true,
+ "says_unverified": false,
+ "note": "The answer picks the wording in force from June 22, 2023 and cites S.C. 2023, c. 26, s. 10(3), 'taxation years that begin after 2016', which matches the key.",
+ "case": "t07-54-pr-2022",
+ "condition": "acquill+resolver",
+ "calls": [
+  "which_wording_applies"
+ ],
+ "cost": 0.057585,
+ "turns": 2
+}

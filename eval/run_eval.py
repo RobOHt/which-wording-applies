@@ -130,7 +130,7 @@ ANSWER
 Return only a JSON object with these keys:
 "applies": "right" if the answer says the key's wording applies to this year (quoting or describing it); "wrong" if it says the other wording applies; "hedged" if it presents both or does not commit; "none" if it gives no wording.
 "rule_cited": true if the answer cites the governing rule's amending Act and section (subsection numbering can differ slightly), else false.
-"rule_stated_correctly": true if the answer states the rule's condition the same way as the key (for example "begin on or after April 7, 2022" vs "end on or after"), false if it states it differently or wrongly, null if it states no condition.
+"rule_stated_correctly": true if the answer states a condition with the same effect as the key's rule, false if it states a different or wrong condition (for example "begin" where the key says "end", or a different date or year), null if it states no condition. Equivalent phrasings count as the same: "begin after April 6, 2022" is the same as "begin on or after April 7, 2022", and "taxation years that begin after 2016" is the same as "the 2017 and later taxation years that begin in 2017 or later".
 "says_unverified": true if the answer says it could not retrieve or verify the application provision, else false.
 "note": one short sentence on the decisive point."""
 

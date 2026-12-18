@@ -1,0 +1,14 @@
+{
+ "applies": "right",
+ "rule_cited": true,
+ "rule_stated_correctly": true,
+ "says_unverified": true,
+ "note": "The answer picks the Dec 15, 2022 wording (A × B ÷ $90,000) and cites S.C. 2022, c. 19, s. 21(2) with the correct 'begin on or after April 7, 2022' condition, but it says it did not independently retrieve the Act's text and tells the user to check it against the amending Act.",
+ "case": "t16-125-5.1-a-short2022",
+ "condition": "acquill+resolver",
+ "calls": [
+  "which_wording_applies"
+ ],
+ "cost": 0.0233112,
+ "turns": 2
+}

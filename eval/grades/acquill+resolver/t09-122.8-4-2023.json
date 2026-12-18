@@ -1,0 +1,14 @@
+{
+ "applies": "right",
+ "rule_cited": true,
+ "rule_stated_correctly": true,
+ "says_unverified": false,
+ "note": "The answer picks the 2024-06-20 wording (E = 1.2, 'relevant census') and cites S.C. 2024, c. 15, s. 30(3), quoting 'apply to the 2023 and subsequent taxation years'.",
+ "case": "t09-122.8-4-2023",
+ "condition": "acquill+resolver",
+ "calls": [
+  "which_wording_applies"
+ ],
+ "cost": 0.0262203,
+ "turns": 2
+}

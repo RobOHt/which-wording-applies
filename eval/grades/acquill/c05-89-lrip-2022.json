@@ -1,0 +1,26 @@
+{
+ "applies": "right",
+ "rule_cited": false,
+ "rule_stated_correctly": null,
+ "says_unverified": true,
+ "note": "The answer quotes the correct 2019-01-01 wording as applying, but it does not cite S.C. 2024, c. 15, s. 20(3) as the application rule. It names the amending Acts without the application subsection, states no 'begin on or after April 7, 2022' condition, and says it could not verify the application provision.",
+ "case": "c05-89-lrip-2022",
+ "condition": "acquill",
+ "calls": [
+  "get_legislation_section",
+  "search_tax",
+  "get_legislation_section",
+  "get_legislation_section",
+  "get_legislation_section",
+  "search_tax",
+  "get_legislation_section",
+  "get_cra_publication",
+  "get_legislation_section",
+  "search_tax",
+  "get_legislation_section",
+  "search_tax",
+  "get_cra_passages"
+ ],
+ "cost": 0.2753428,
+ "turns": 14
+}

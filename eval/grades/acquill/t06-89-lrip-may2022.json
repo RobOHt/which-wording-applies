@@ -1,0 +1,30 @@
+{
+ "applies": "hedged",
+ "rule_cited": false,
+ "rule_stated_correctly": null,
+ "says_unverified": true,
+ "note": "The answer leans toward the amended wording but says it could not confirm, presents both versions, and does not cite S.C. 2024, c. 15, s. 20(3) as the application rule (only s. 20 generally, and the CRA guide's April 6, 2022 start date).",
+ "case": "t06-89-lrip-may2022",
+ "condition": "acquill",
+ "calls": [
+  "get_legislation_section",
+  "search_tax",
+  "get_legislation_section",
+  "get_legislation_section",
+  "get_legislation_section",
+  "get_legislation_section",
+  "get_legislation_section",
+  "get_legislation_section",
+  "search_tax",
+  "search_tax",
+  "get_legislation_section",
+  "get_cra_publication",
+  "search_tax",
+  "get_cra_passages",
+  "get_legislation_section",
+  "get_legislation_section",
+  "get_legislation_section"
+ ],
+ "cost": 0.3003361,
+ "turns": 18
+}

@@ -1,0 +1,14 @@
+{
+ "applies": "right",
+ "rule_cited": true,
+ "rule_stated_correctly": true,
+ "says_unverified": false,
+ "note": "The answer identifies the 2022-12-15 wording (A × B ÷ $90,000) and cites S.C. 2022, c. 19, s. 21(2), applying to taxation years beginning on or after April 7, 2022, matching the key.",
+ "case": "c04-125-5.1-a-2024",
+ "condition": "acquill+resolver",
+ "calls": [
+  "which_wording_applies"
+ ],
+ "cost": 0.022767800000000005,
+ "turns": 2
+}

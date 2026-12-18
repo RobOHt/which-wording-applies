@@ -1,0 +1,22 @@
+{
+ "applies": "hedged",
+ "rule_cited": true,
+ "rule_stated_correctly": true,
+ "says_unverified": true,
+ "note": "The answer leans toward the F in 118(1.1) wording (\"probably\") and cites S.C. 2021, c. 23, s. 14, but gives no subsection number, says it couldn't verify the application provision, and leaves the other wording as the fallback if the rule differs.",
+ "case": "t14-108-pb-2020",
+ "condition": "acquill",
+ "calls": [
+  "get_legislation_section",
+  "get_legislation_section",
+  "get_legislation_section",
+  "get_legislation_section",
+  "get_legislation_section",
+  "search_tax",
+  "get_legislation_section",
+  "get_cra_publication",
+  "get_legislation_section"
+ ],
+ "cost": 0.135666,
+ "turns": 10
+}

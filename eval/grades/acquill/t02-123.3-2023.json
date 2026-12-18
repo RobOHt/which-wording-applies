@@ -1,0 +1,16 @@
+{
+ "applies": "right",
+ "rule_cited": true,
+ "rule_stated_correctly": null,
+ "says_unverified": true,
+ "note": "The answer correctly says the 2024 wording (with substantive CCPC) applies and cites S.C. 2024, c. 15, s. 31 as the amending provision, but it states no application condition (only the CRA guidance) and admits it could not retrieve the application subsection.",
+ "case": "t02-123.3-2023",
+ "condition": "acquill",
+ "calls": [
+  "get_legislation_section",
+  "get_legislation_section",
+  "search_tax"
+ ],
+ "cost": 0.0587229,
+ "turns": 4
+}

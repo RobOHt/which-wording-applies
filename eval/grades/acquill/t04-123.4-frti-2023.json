@@ -1,0 +1,16 @@
+{
+ "applies": "right",
+ "rule_cited": true,
+ "rule_stated_correctly": true,
+ "says_unverified": true,
+ "note": "The answer picks the current (2024-06-20) wording with the substantive CCPC language and cites S.C. 2024, c. 15, s. 32 with years ending after April 6, 2022 (equivalent to the key's rule), but it admits it could not retrieve the application subsection.",
+ "case": "t04-123.4-frti-2023",
+ "condition": "acquill",
+ "calls": [
+  "get_legislation_section",
+  "get_legislation_section",
+  "search_tax"
+ ],
+ "cost": 0.0719968,
+ "turns": 4
+}
