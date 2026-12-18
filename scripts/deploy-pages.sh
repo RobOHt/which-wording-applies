@@ -4,7 +4,7 @@
 set -eu
 here=$(cd "$(dirname "$0")/.." && pwd)
 [ -f "$here/site/data/ita/meta.json" ] || { echo "build the dataset first (site/data/ita/meta.json missing)"; exit 1; }
-current=$(python -c "import json;print(json.load(open('$here/site/data/ita/meta.json'))['current_to'])")
+current=$(python -c "import json,sys;print(json.load(open(sys.argv[1]))['current_to'])" "$here/site/data/ita/meta.json")
 tmp=$(mktemp -d)
 cp -R "$here/site/." "$tmp/"
 touch "$tmp/.nojekyll"
