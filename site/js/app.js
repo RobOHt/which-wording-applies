@@ -228,14 +228,23 @@ async function run(rawLabel, ys, ye, push = true) {
   }
   const prov = data.provisions[label];
   if (!prov) {
-    const near = Object.keys(data.provisions).filter((k) => k.startsWith(label.replace(/\)$/, ''))).slice(0, 12);
+    let near = Object.keys(data.provisions).filter((k) => k.startsWith(label.replace(/\)$/, ''))).slice(0, 12);
+    if (!near.length) {
+      // offer the parent's own parts: 125(5.1)(z) -> 125(5.1)(a), 125(5.1)(b)
+      const parent = label.replace(/\([^()]*\)$/, '');
+      near = Object.keys(data.provisions).filter((k) => k.startsWith(parent + '(') && !k.slice(parent.length).replace(/^\([^()]*\)/, '').length).slice(0, 12);
+    }
     return showError(`No provision labelled <strong>${esc(label)}</strong> in section ${esc(sec)}.${near.length ? ' Did you mean ' + near.map((k) => `<a href="?p=${encodeURIComponent(k)}&start=${ys}&end=${ye}">${esc(k)}</a>`).join(', ') + '?' : ''}`);
   }
   let res;
   try {
     res = resolve(prov, ys, ye);
   } catch (e) {
-    return showError(esc(e.message));
+    const friendly = {
+      'year_start is after year_end': 'The taxation year has to begin before it ends.',
+      'a taxation year cannot be longer than 53 weeks (ITA 249.1)': 'A taxation year cannot be longer than 53 weeks (ITA 249.1).',
+    }[e.message] || e.message;
+    return showError(esc(friendly));
   }
   render(label, data, prov, res, ys, ye);
   if (push) history.replaceState(null, '', `?p=${encodeURIComponent(label)}&start=${ys}&end=${ye}`);
