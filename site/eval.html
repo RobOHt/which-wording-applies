@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evaluation · Which wording applies</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .score { width: 100%; border-collapse: collapse; margin: 10px 0 26px; font-size: 0.95rem; }
+    .score th, .score td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    .score th { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+    .score td.n { font-variant-numeric: tabular-nums; font-weight: 600; }
+    .case { border: 1px solid var(--line); border-radius: 10px; margin: 0 0 16px; overflow: hidden; }
+    .case > header { padding: 12px 16px; background: var(--wash); border-bottom: 1px solid var(--line); }
+    .case > header h3 { margin: 0; font-size: 1.02rem; }
+    .case > header p { margin: 4px 0 0; font-size: 0.9rem; color: var(--muted); }
+    .runs { display: grid; grid-template-columns: 1fr 1fr; }
+    .run { padding: 12px 16px; border-right: 1px solid var(--line); min-width: 0; }
+    .run:last-child { border-right: 0; }
+    .run h4 { margin: 0 0 6px; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); }
+    .run details { margin-top: 6px; font-size: 0.9rem; }
+    .run pre { white-space: pre-wrap; font-family: var(--sans); font-size: 0.88rem; background: var(--wash); padding: 10px; border-radius: 6px; max-height: 360px; overflow: auto; }
+    .calls { font-size: 0.8rem; color: var(--muted); }
+    @media (max-width: 760px) { .runs { grid-template-columns: 1fr; } .run { border-right: 0; border-bottom: 1px solid var(--line); } }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <h1>Does Claude pick the right wording for a taxation year?</h1>
+      <p class="lede">The same question, the same model, run twice: once with the Acquill Canadian Tax connector alone, once with the same connector plus this project's resolver. Each answer is graded against a key checked by hand against the amending Act.</p>
+      <p class="currency" id="meta">Loading results…</p>
+      <p class="currency"><a href="./">Back to the resolver</a></p>
+    </div>
+  </header>
+  <main class="wrap">
+    <section id="summary"></section>
+    <section id="cases"></section>
+  </main>
+  <footer class="wrap foot">
+    <span>Built by <a href="https://github.com/RobOHt">Robin Zhong</a>. Transcripts, grades and the scripts that produced them are in the <a href="https://github.com/RobOHt/which-wording-applies/tree/main/eval">repository</a>.</span>
+  </footer>
+  <script type="module" src="js/eval.js"></script>
+</body>
+</html>

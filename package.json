@@ -1,0 +1,10 @@
+{
+  "name": "which-wording-applies",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Which wording of an Income Tax Act provision applies to a taxation year, from Justice Canada's official XML and the amending Acts' own application provisions.",
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  }
+}

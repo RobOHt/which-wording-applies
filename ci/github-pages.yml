@@ -1,0 +1,59 @@
+name: Rebuild from Justice Canada and deploy
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '23 7 * * 2'   # every Tuesday: Justice Canada publishes consolidations every few weeks
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Fetch Justice Canada's XML (every consolidation of the ITA, and the annual statutes)
+        run: |
+          git clone --quiet --filter=blob:none --no-checkout https://github.com/justicecanada/laws-lois-xml.git "$RUNNER_TEMP/laws"
+          mkdir -p "$RUNNER_TEMP/ita-versions"
+          git -C "$RUNNER_TEMP/laws" log --format=%H -- eng/acts/I-3.3.xml \
+            | xargs -P 8 -I{} curl -sS --compressed --retry 3 -o "$RUNNER_TEMP/ita-versions/{}.xml" \
+                "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/{}/eng/acts/I-3.3.xml"
+          git -C "$RUNNER_TEMP/laws" checkout HEAD -- annual-statutes-lois-annuelles/en
+          ls "$RUNNER_TEMP/ita-versions" | wc -l
+      - name: Build the dataset
+        env:
+          LAWS_REPO: ${{ runner.temp }}/laws
+          ITA_CACHE: ${{ runner.temp }}/ita-versions
+        run: python pipeline/build.py --out site/data
+      - name: Tests (resolver, MCP contract, real cases)
+        run: npm test
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

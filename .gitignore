@@ -1,0 +1,10 @@
+site/data/
+node_modules/
+__pycache__/
+*.pyc
+pipeline/survey_rules.json
+.wrangler/
+worker/.dev.vars
+*.log
+.cache/
+eval/candidates*.txt
