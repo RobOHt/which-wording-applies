@@ -2,7 +2,7 @@
 
 Which wording of an Income Tax Act provision governs a given taxation year, decided by the amending Act's own application provision rather than by the date the consolidated text changed.
 
-**Live page** https://roboht.github.io/which-wording-applies/ · **Evaluation** https://roboht.github.io/which-wording-applies/eval.html · **MCP server** `worker/` (Streamable HTTP, two read-only tools)
+**Live page** https://roboht.github.io/which-wording-applies/ · **Evaluation** https://roboht.github.io/which-wording-applies/eval.html · **MCP endpoint** `https://which-wording-applies.robinzhongsh2.workers.dev/mcp` (Streamable HTTP, two read-only tools)
 
 ![The resolver answering for section 123.3 and a calendar 2022 year](docs/uat/live-01-123.3-2022.png)
 
@@ -33,7 +33,7 @@ Across the 2,217 provisions changed since February 2021 and the calendar years 2
 It comes in three forms that share one resolver, `site/js/resolver.js`.
 
 - **The page** (GitHub Pages), with presets for the cases above, a word-level diff against the year-end wording, and links to the exact Justice Canada XML each wording and rule came from.
-- **An MCP server** (`worker/`, a Cloudflare Worker, Streamable HTTP, stateless, JSON responses) with two read-only tools, `which_wording_applies(provision, year_start, year_end)` and `provision_history(provision)`. It follows the same conventions as the [Acquill Canadian Tax](https://tax.acquill.com) connector so the two can sit side by side in Claude or ChatGPT. Run it locally with `node server/local.mjs` (MCP at `http://localhost:8787/mcp`) or deploy it with `npx wrangler deploy` from `worker/`.
+- **An MCP server** live at `https://which-wording-applies.robinzhongsh2.workers.dev/mcp` (`worker/`, a Cloudflare Worker, Streamable HTTP, stateless, JSON responses) with two read-only tools, `which_wording_applies(provision, year_start, year_end)` and `provision_history(provision)`. It follows the same conventions as the [Acquill Canadian Tax](https://tax.acquill.com) connector so the two can sit side by side in Claude or ChatGPT. Run it locally with `node server/local.mjs` (MCP at `http://localhost:8787/mcp`) or deploy it with `npx wrangler deploy` from `worker/`.
 - **The dataset**, `site/data/ita/sections/<section>.json`, one file per section with every provision's wordings, in-force dates, amending instructions and parsed rules.
 
 ## Evaluation
