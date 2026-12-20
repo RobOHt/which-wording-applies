@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Which wording applies · Income Tax Act by taxation year</title>
+  <meta name="description" content="Which wording of an Income Tax Act provision applies to a taxation year, read from Justice Canada's consolidations and the amending Acts' own application provisions.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%231d5f8a%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-family=%27Georgia%27 font-size=%2718%27 fill=%27white%27 text-anchor=%27middle%27%3E%C2%A7%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <h1>Which wording applies</h1>
+      <p class="lede">Pick a provision of the Income Tax Act and a taxation year. You get the wording that governs that year, the amending Act's own application rule quoted, and a warning when the law as of the year-end shows a different wording.</p>
+      <p class="currency" id="currency">Loading Justice Canada's consolidations…</p>
+      <p class="currency"><a href="eval.html">Evaluation: Claude answering 24 taxation-year questions with and without this resolver</a> · MCP endpoint <code>https://which-wording-applies.robinzhongsh2.workers.dev/mcp</code> · <a href="https://github.com/RobOHt/which-wording-applies">Code and tests</a></p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <form id="q" class="query" autocomplete="off">
+      <div class="field prov">
+        <label for="prov">Provision</label>
+        <input id="prov" name="p" placeholder="125(5.1)(a), 123.3, 248(1) &quot;substantive CCPC&quot;" spellcheck="false" required>
+        <ul id="suggest" class="suggest" role="listbox" hidden></ul>
+      </div>
+      <div class="field">
+        <label for="start">Taxation year begins</label>
+        <input id="start" name="start" type="date" required>
+      </div>
+      <div class="field">
+        <label for="end">Taxation year ends</label>
+        <input id="end" name="end" type="date" required>
+      </div>
+      <button type="submit">Resolve</button>
+    </form>
+
+    <section class="examples" aria-label="Examples">
+      <span>Try:</span>
+      <a href="?p=123.3&start=2022-01-01&end=2022-12-31">123.3, calendar 2022</a>
+      <a href="?p=125(5.1)(a)&start=2022-01-01&end=2022-12-31">125(5.1)(a), calendar 2022</a>
+      <a href="?p=125(5.1)(a)&start=2022-05-01&end=2022-11-30">125(5.1)(a), May to Nov 2022 short year</a>
+      <a href="?p=18.2(2)&start=2023-01-01&end=2023-12-31">18.2(2) EIFEL, calendar 2023</a>
+      <a href="?p=18(1)(h)&start=2024-01-01&end=2024-12-31">18(1)(h), calendar 2024</a>
+    </section>
+
+    <section id="out" aria-live="polite"></section>
+
+    <section class="about">
+      <h2>How it works</h2>
+      <p>Justice Canada's consolidated Income Tax Act says, in its own words, "Application provisions are not included in the consolidated text; see relevant amending Acts." So the wording in force on a date is not always the wording that governs a taxation year. An amendment can reach back to years that began long before it was enacted, or wait for years that begin later.</p>
+      <p>This page reads three official sources, all from Justice Canada's repository <a href="https://github.com/justicecanada/laws-lois-xml">justicecanada/laws-lois-xml</a>. The first is every consolidation of the Act since February 26, 2021, which gives each wording a provision has had and the date it came into force. The second is the amendment history on each section, which names the amending Act and section behind each change. The third is the amending Acts as enacted (annual statutes), whose application or coming-into-force subsections say which taxation years the change governs. Amending Acts from 2026 that Justice Canada has not yet published as XML are read from the Parliament of Canada's text of the bill as passed at royal assent, and the page says so wherever one is used. The resolver applies those rules to your year, quotes each one, and says plainly when a rule needs a person to read it.</p>
+      <p class="fine">Contains information licensed under the <a href="https://open.canada.ca/en/open-government-licence-canada">Open Government Licence – Canada</a>. This is not an official version of the Income Tax Act or of any amending Act, and it is research material, not tax advice. Rules that turn on facts (transactions after a date, elections, exceptions) are flagged rather than decided.</p>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <span>Built by <a href="https://github.com/RobOHt">Robin Zhong</a> as a companion to the <a href="https://tax.acquill.com">Acquill Canadian Tax</a> connector, without affiliation.</span>
+    <a href="https://github.com/RobOHt/which-wording-applies">Code, tests and evaluation</a>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

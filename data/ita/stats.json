@@ -1,0 +1,20 @@
+{
+ "consolidations": 47,
+ "first": "2021-02-26",
+ "current_to": "November 29, 2026",
+ "provisions": 33918,
+ "provisions_changed_since_first": 2217,
+ "changes": 2796,
+ "changes_linked": 2740,
+ "amending_sections_behind_changes": 475,
+ "reach_back_before_in_force": 339,
+ "wait_after_in_force_only": 6,
+ "rule_kinds": {
+  "year_label": 48,
+  "year_end": 19,
+  "year_begin": 71,
+  "in_force": 315,
+  "event": 78,
+  "other": 18
+ }
+}

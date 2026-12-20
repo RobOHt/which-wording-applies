@@ -1,0 +1,342 @@
+{
+ "act": "Income Tax Act (R.S.C., 1985, c. 1 (5th Supp.))",
+ "source": "github.com/justicecanada/laws-lois-xml",
+ "consolidations": [
+  {
+   "sha": "1fb8069ccea31210a735312bf041770d11454c0f",
+   "commit_date": "2021-02-26",
+   "current_to": null,
+   "consolidation": "2021-01-11",
+   "xml": "https://github.com/justicecanada/laws-lois-xml/blob/1fb8069ccea31210a735312bf041770d11454c0f/eng/acts/I-3.3.xml"
+  },
+  {
+   "sha": "2626767c96a33f37b5d1c1b04dd063fd658c518a",
+   "commit_date": "2021-05-14",
+   "current_to": null,
+   "consolidation": "2021-05-05",
+   "xml": "https://github.com/justicecanada/laws-lois-xml/blob/2626767c96a33f37b5d1c1b04dd063fd658c518a/eng/acts/I-3.3.xml"
+  },
+  {
+   "sha": "f61e218b558d039cb358d52a1a790714c2eee691",
+   "commit_date": "2021-05-27",
+   "current_to": null,
+   "consolidation": "2021-05-20",
+   "xml": "https://github.com/justicecanada/laws-lois-xml/blob/f61e218b558d039cb358d52a1a790714c2eee691/eng/acts/I-3.3.xml"
+  },
+  {
+   "sha": "d67469e2aaf0f752b3dd7597cf48b32edc032be4",
+   "commit_date": "2021-08-10",
+   "current_to": null,
+   "consolidation": "2021-07-20",
+   "xml": "https://github.com/justicecanada/laws-lois-xml/blob/d67469e2aaf0f752b3dd7597cf48b32edc032be4/eng/acts/I-3.3.xml"
+  },
+  {
+   "sha": "b62cabc69e8647acad4bc1129303e9cdfaa0fe1e",
+   "commit_date": "2022-01-11",
+   "current_to": null,
+   "consolidation": "2021-12-24",
+   "xml": "https://github.com/justicecanada/laws-lois-xml/blob/b62cabc69e8647acad4bc1129303e9cdfaa0fe1e/eng/acts/I-3.3.xml"
+  },
+  {
+   "sha": "6edbad19bf5b9c5ea9ed16d904c2eafb50057e88",
+   "commit_date": "2022-06-29",
+   "current_to": null,
+   "consolidation": "2022-06-21",
+   "xml": "https://github.com/justicecanada/laws-lois-xml/blob/6edbad19bf5b9c5ea9ed16d904c2eafb50057e88/eng/acts/I-3.3.xml"
+  },
+  {
+   "sha": "2550c5ed22c36a4616bb13c72bd63c9ed565ada8",
+   "commit_date": "2022-07-28",
+   "current_to": null,
+   "consolidation": "2022-06-28",
+   "xml": "https://github.com/justicecanada/laws-lois-xml/blob/2550c5ed22c36a4616bb13c72bd63c9ed565ada8/eng/acts/I-3.3.xml"
+  },
+  {
+   "sha": "db1d11c053e9df75f38a88d53468fddaf15e56a8",
+   "commit_date": "2022-08-03",
+   "current_to": null,
+   "consolidation": "2022-07-14",
+   "xml": "https://github.com/justicecanada/laws-lois-xml/blob/db1d11c053e9df75f38a88d53468fddaf15e56a8/eng/acts/I-3.3.xml"
+  },
+  {
+   "sha": "364202d0ee3fda13248363fdd103800e7993f43c",
+   "commit_date": "2022-09-15",
+   "current_to": null,
+   "consolidation": "2022-09-12",
+   "xml": "https://github.com/justicecanada/laws-lois-xml/blob/364202d0ee3fda13248363fdd103800e7993f43c/eng/acts/I-3.3.xml"
+  },
+  {
+   "sha": "0f51f94a1a0e77081dc3fb251b76d3adaad92f9d",
+   "commit_date": "2022-10-31",
+   "current_to": null,
+   "consolidation": "2022-10-19",
+   "xml": "https://github.com/justicecanada/laws-lois-xml/blob/0f51f94a1a0e77081dc3fb251b76d3adaad92f9d/eng/acts/I-3.3.xml"
+  },
+  {
+   "sha": "a4ce41498e49c776848205541899e07a21915a49",
+   "commit_date": "2022-12-09",
+   "current_to": null,
+   "consolidation": "2022-11-29",
+   "xml": "https://github.com/justicecanada/laws-lois-xml/blob/a4ce41498e49c776848205541899e07a21915a49/eng/acts/I-3.3.xml"
+  },
+  {
+   "sha": "372a3f4bbf785323265756e4833368e91e6cbcc5",
+   "commit_date": "2023-01-17",
+   "current_to": null,
+   "consolidation": "2023-01-01",
+   "xml": "https://github.com/justicecanada/laws-lois-xml/blob/372a3f4bbf785323265756e4833368e91e6cbcc5/eng/acts/I-3.3.xml"
+  },
+  {
+   "sha": "65fdbc18dc7de8a59f17fa4f62d98391bb0903dc",
+   "commit_date": "2023-01-20",
+   "current_to": null,
+   "consolidation": "2023-01-12",
+   "xml": "https://github.com/justicecanada/laws-lois-xml/blob/65fdbc18dc7de8a59f17fa4f62d98391bb0903dc/eng/acts/I-3.3.xml"
+  },
+  {
+   "sha": "2d53c0d07fb09f0f5927fe5f51dc0bd0bb158dac",
+   "commit_date": "2023-02-17",
+   "current_to": null,
+   "consolidation": "2023-02-09",
+   "xml": "https://github.com/justicecanada/laws-lois-xml/blob/2d53c0d07fb09f0f5927fe5f51dc0bd0bb158dac/eng/acts/I-3.3.xml"
+  },
+  {
+   "sha": "f1061e6717a2a99e31da6aac1bd5c5fba89ae125",
+   "commit_date": "2023-04-18",
+   "current_to": null,
+   "consolidation": "2023-04-05",
+   "xml": "https://github.com/justicecanada/laws-lois-xml/blob/f1061e6717a2a99e31da6aac1bd5c5fba89ae125/eng/acts/I-3.3.xml"
+  },
+  {
+   "sha": "d58ffc2070e8ca7d8bcd61753c7c8139d0aaa4a9",
+   "commit_date": "2023-05-26",
+   "current_to": null,
+   "consolidation": "2023-05-18",
+   "xml": "https://github.com/justicecanada/laws-lois-xml/blob/d58ffc2070e8ca7d8bcd61753c7c8139d0aaa4a9/eng/acts/I-3.3.xml"
+  },
+  {
+   "sha": "76b1500f99c7f4b5420402c57b130722bcadc7ea",
+   "commit_date": "2023-07-07",
+   "current_to": null,
+   "consolidation": "2023-06-22",
+   "xml": "https://github.com/justicecanada/laws-lois-xml/blob/76b1500f99c7f4b5420402c57b130722bcadc7ea/eng/acts/I-3.3.xml"
+  },
+  {
+   "sha": "b88cac88557ac3f214f16c66b684036e8a2b2c2c",
+   "commit_date": "2023-08-01",
+   "current_to": null,
+   "consolidation": "2023-06-29",
+   "xml": "https://github.com/justicecanada/laws-lois-xml/blob/b88cac88557ac3f214f16c66b684036e8a2b2c2c/eng/acts/I-3.3.xml"
+  },
+  {
+   "sha": "67bbc5d5e9f6e0b6b0a0333b2f946111cc6d8d33",
+   "commit_date": "2023-12-01",
+   "current_to": null,
+   "consolidation": "2023-11-15",
+   "xml": "https://github.com/justicecanada/laws-lois-xml/blob/67bbc5d5e9f6e0b6b0a0333b2f946111cc6d8d33/eng/acts/I-3.3.xml"
+  },
+  {
+   "sha": "b7983fb22dd6183205694fd9afbe43013ae7e9cc",
+   "commit_date": "2024-01-19",
+   "current_to": null,
+   "consolidation": "2023-12-16",
+   "xml": "https://github.com/justicecanada/laws-lois-xml/blob/b7983fb22dd6183205694fd9afbe43013ae7e9cc/eng/acts/I-3.3.xml"
+  },
+  {
+   "sha": "ff626e98bf1c3c98012cf0ec30249010f04f1a4d",
+   "commit_date": "2024-02-05",
+   "current_to": null,
+   "consolidation": "2024-01-15",
+   "xml": "https://github.com/justicecanada/laws-lois-xml/blob/ff626e98bf1c3c98012cf0ec30249010f04f1a4d/eng/acts/I-3.3.xml"
+  },
+  {
+   "sha": "36238f50126ffb58b9d1b8ea13c0130a14f10567",
+   "commit_date": "2024-02-06",
+   "current_to": "January 14, 2024",
+   "consolidation": "2024-01-24",
+   "xml": "https://github.com/justicecanada/laws-lois-xml/blob/36238f50126ffb58b9d1b8ea13c0130a14f10567/eng/acts/I-3.3.xml"
+  },
+  {
+   "sha": "f4e299efe9187db4a388ad9f908bfe82bb935bb9",
+   "commit_date": "2024-03-15",
+   "current_to": "February 20, 2024",
+   "consolidation": "2024-03-07",
+   "xml": "https://github.com/justicecanada/laws-lois-xml/blob/f4e299efe9187db4a388ad9f908bfe82bb935bb9/eng/acts/I-3.3.xml"
+  },
+  {
+   "sha": "9cc55fc9d152e8bf8496522fb1404c9c3d4fc1da",
+   "commit_date": "2024-06-27",
+   "current_to": "May 28, 2024",
+   "consolidation": "2024-06-12",
+   "xml": "https://github.com/justicecanada/laws-lois-xml/blob/9cc55fc9d152e8bf8496522fb1404c9c3d4fc1da/eng/acts/I-3.3.xml"
+  },
+  {
+   "sha": "83e1b369e2091e7cfc1caca21a20e086686ad96a",
+   "commit_date": "2024-09-10",
+   "current_to": "June 19, 2024",
+   "consolidation": "2024-06-21",
+   "xml": "https://github.com/justicecanada/laws-lois-xml/blob/83e1b369e2091e7cfc1caca21a20e086686ad96a/eng/acts/I-3.3.xml"
+  },
+  {
+   "sha": "f51f6f9c0e6fedcac9d4cb7d7f60b4bd0d8cfb84",
+   "commit_date": "2024-09-25",
+   "current_to": "June 20, 2024",
+   "consolidation": "2024-07-24",
+   "xml": "https://github.com/justicecanada/laws-lois-xml/blob/f51f6f9c0e6fedcac9d4cb7d7f60b4bd0d8cfb84/eng/acts/I-3.3.xml"
+  },
+  {
+   "sha": "d88024435e65b0f56dd545212826945be0b5babe",
+   "commit_date": "2024-11-01",
+   "current_to": "October 14, 2024",
+   "consolidation": "2024-10-15",
+   "xml": "https://github.com/justicecanada/laws-lois-xml/blob/d88024435e65b0f56dd545212826945be0b5babe/eng/acts/I-3.3.xml"
+  },
+  {
+   "sha": "296369b8292ea344403f65a9a13d2a66d20f7de1",
+   "commit_date": "2025-02-13",
+   "current_to": "January 22, 2025",
+   "consolidation": "2025-01-23",
+   "xml": "https://github.com/justicecanada/laws-lois-xml/blob/296369b8292ea344403f65a9a13d2a66d20f7de1/eng/acts/I-3.3.xml"
+  },
+  {
+   "sha": "0a3f4985e4d2061ba7e03154bd1cfcaf2eb1e11d",
+   "commit_date": "2025-03-07",
+   "current_to": "February 4, 2025",
+   "consolidation": "2025-02-05",
+   "xml": "https://github.com/justicecanada/laws-lois-xml/blob/0a3f4985e4d2061ba7e03154bd1cfcaf2eb1e11d/eng/acts/I-3.3.xml"
+  },
+  {
+   "sha": "2355d5e7f35d9d7d96e2f7d9f053026d26fc3ee0",
+   "commit_date": "2025-06-24",
+   "current_to": "June 09, 2025",
+   "consolidation": "2025-06-10",
+   "xml": "https://github.com/justicecanada/laws-lois-xml/blob/2355d5e7f35d9d7d96e2f7d9f053026d26fc3ee0/eng/acts/I-3.3.xml"
+  },
+  {
+   "sha": "adfc11b12ce0039413d69a35693a39ef735c906e",
+   "commit_date": "2025-07-24",
+   "current_to": "July 17, 2025",
+   "consolidation": "2025-07-18",
+   "xml": "https://github.com/justicecanada/laws-lois-xml/blob/adfc11b12ce0039413d69a35693a39ef735c906e/eng/acts/I-3.3.xml"
+  },
+  {
+   "sha": "c9cac9129b7dd42752ea5b0c62202c283c10a416",
+   "commit_date": "2025-07-31",
+   "current_to": "July 24, 2025",
+   "consolidation": "2025-07-25",
+   "xml": "https://github.com/justicecanada/laws-lois-xml/blob/c9cac9129b7dd42752ea5b0c62202c283c10a416/eng/acts/I-3.3.xml"
+  },
+  {
+   "sha": "1fe537625e058b19184779bd47de75b36c7ee0c3",
+   "commit_date": "2025-08-15",
+   "current_to": "August 11, 2025",
+   "consolidation": "2025-08-12",
+   "xml": "https://github.com/justicecanada/laws-lois-xml/blob/1fe537625e058b19184779bd47de75b36c7ee0c3/eng/acts/I-3.3.xml"
+  },
+  {
+   "sha": "1d32a2167c769eea0c986b7df09bbb777e35b89d",
+   "commit_date": "2025-09-15",
+   "current_to": "September 01, 2025",
+   "consolidation": "2025-09-02",
+   "xml": "https://github.com/justicecanada/laws-lois-xml/blob/1d32a2167c769eea0c986b7df09bbb777e35b89d/eng/acts/I-3.3.xml"
+  },
+  {
+   "sha": "824a5d735af98b6af9aa188f8524a1b36aba5eeb",
+   "commit_date": "2025-10-15",
+   "current_to": "September 29, 2025",
+   "consolidation": "2025-09-30",
+   "xml": "https://github.com/justicecanada/laws-lois-xml/blob/824a5d735af98b6af9aa188f8524a1b36aba5eeb/eng/acts/I-3.3.xml"
+  },
+  {
+   "sha": "b4bdc2c236f0448809ab026e7a62918fbf574e5f",
+   "commit_date": "2025-11-04",
+   "current_to": "October 14, 2025",
+   "consolidation": "2025-10-15",
+   "xml": "https://github.com/justicecanada/laws-lois-xml/blob/b4bdc2c236f0448809ab026e7a62918fbf574e5f/eng/acts/I-3.3.xml"
+  },
+  {
+   "sha": "05972001e027b675c87f7ada76fc8aca44688d0b",
+   "commit_date": "2025-11-27",
+   "current_to": "November 20, 2025",
+   "consolidation": "2025-11-21",
+   "xml": "https://github.com/justicecanada/laws-lois-xml/blob/05972001e027b675c87f7ada76fc8aca44688d0b/eng/acts/I-3.3.xml"
+  },
+  {
+   "sha": "5b8b2cb421e5d2ac575e5bbed596d9eec69d8174",
+   "commit_date": "2025-12-19",
+   "current_to": "December 2, 2025",
+   "consolidation": "2025-12-03",
+   "xml": "https://github.com/justicecanada/laws-lois-xml/blob/5b8b2cb421e5d2ac575e5bbed596d9eec69d8174/eng/acts/I-3.3.xml"
+  },
+  {
+   "sha": "959c747374b47e78649d14efb093b8464849b2a9",
+   "commit_date": "2026-02-03",
+   "current_to": "December 29, 2025",
+   "consolidation": "2026-01-20",
+   "xml": "https://github.com/justicecanada/laws-lois-xml/blob/959c747374b47e78649d14efb093b8464849b2a9/eng/acts/I-3.3.xml"
+  },
+  {
+   "sha": "05d53246b341a7c6ab0119cbfb0e45dbf9e4f317",
+   "commit_date": "2026-03-04",
+   "current_to": "February 18, 2025",
+   "consolidation": "2026-02-19",
+   "xml": "https://github.com/justicecanada/laws-lois-xml/blob/05d53246b341a7c6ab0119cbfb0e45dbf9e4f317/eng/acts/I-3.3.xml"
+  },
+  {
+   "sha": "340120ee5b9b1acae7d1bf489c57d21a9e3b2b44",
+   "commit_date": "2026-04-01",
+   "current_to": "March 17, 2026",
+   "consolidation": "2026-03-18",
+   "xml": "https://github.com/justicecanada/laws-lois-xml/blob/340120ee5b9b1acae7d1bf489c57d21a9e3b2b44/eng/acts/I-3.3.xml"
+  },
+  {
+   "sha": "bf9e08bf6e07a1c71b6b226773293d144b497f99",
+   "commit_date": "2026-05-25",
+   "current_to": "March 31, 2026",
+   "consolidation": "2026-04-01",
+   "xml": "https://github.com/justicecanada/laws-lois-xml/blob/bf9e08bf6e07a1c71b6b226773293d144b497f99/eng/acts/I-3.3.xml"
+  },
+  {
+   "sha": "12cc1320527296aa73a457af474eb5197fe4dcfd",
+   "commit_date": "2026-05-29",
+   "current_to": "April 28, 2026",
+   "consolidation": "2026-04-29",
+   "xml": "https://github.com/justicecanada/laws-lois-xml/blob/12cc1320527296aa73a457af474eb5197fe4dcfd/eng/acts/I-3.3.xml"
+  },
+  {
+   "sha": "d6853c4af2ae0b7ab8c205a0e95ee734b9945c31",
+   "commit_date": "2026-07-23",
+   "current_to": "June 14, 2026",
+   "consolidation": "2026-06-15",
+   "xml": "https://github.com/justicecanada/laws-lois-xml/blob/d6853c4af2ae0b7ab8c205a0e95ee734b9945c31/eng/acts/I-3.3.xml"
+  },
+  {
+   "sha": "a782c13dbf0c710f33d8b2adc3e42377c94d0626",
+   "commit_date": "2026-08-24",
+   "current_to": "June 21, 2026",
+   "consolidation": "2026-06-22",
+   "xml": "https://github.com/justicecanada/laws-lois-xml/blob/a782c13dbf0c710f33d8b2adc3e42377c94d0626/eng/acts/I-3.3.xml"
+  },
+  {
+   "sha": "855cdfc65207a6906c414e09a77d7f93267c5356",
+   "commit_date": "2026-11-16",
+   "current_to": "October 29, 2026",
+   "consolidation": "2026-10-30",
+   "xml": "https://github.com/justicecanada/laws-lois-xml/blob/855cdfc65207a6906c414e09a77d7f93267c5356/eng/acts/I-3.3.xml"
+  },
+  {
+   "sha": "37bd482b1bbcff2da542853f6b14c7cf5b6f836f",
+   "commit_date": "2026-12-11",
+   "current_to": "November 29, 2026",
+   "consolidation": "2026-11-13",
+   "xml": "https://github.com/justicecanada/laws-lois-xml/blob/37bd482b1bbcff2da542853f6b14c7cf5b6f836f/eng/acts/I-3.3.xml"
+  }
+ ],
+ "current_to": "November 29, 2026",
+ "built_at": "2026-12-18T14:55:48Z",
+ "annual_statutes_sha": "37bd482b1bbcff2da542853f6b14c7cf5b6f836f",
+ "provisions": 33918,
+ "changes": 2796,
+ "changes_linked": 2740,
+ "licence": "Contains information licensed under the Open Government Licence – Canada. Not an official version."
+}
